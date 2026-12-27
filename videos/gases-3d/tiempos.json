@@ -1,0 +1,592 @@
+{
+ "duracion": 26.68,
+ "lineas": [
+  {
+   "n": 1,
+   "texto": "Te lo aguantaste. ¿A dónde se fue?",
+   "ini": 0.03,
+   "fin": 1.69,
+   "palabras": [
+    {
+     "t": "Te",
+     "ini": 0.03,
+     "fin": 0.08
+    },
+    {
+     "t": "lo",
+     "ini": 0.068,
+     "fin": 0.144
+    },
+    {
+     "t": "aguantaste.",
+     "ini": 0.155,
+     "fin": 0.71
+    },
+    {
+     "t": "¿A",
+     "ini": 0.99,
+     "fin": 1.04
+    },
+    {
+     "t": "dónde",
+     "ini": 1.015,
+     "fin": 1.222
+    },
+    {
+     "t": "se",
+     "ini": 1.233,
+     "fin": 1.352
+    },
+    {
+     "t": "fue?",
+     "ini": 1.363,
+     "fin": 1.667
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "texto": "El gas llega a la puerta de salida, y tú la cierras con todas tus fuerzas.",
+   "ini": 1.99,
+   "fin": 5.41,
+   "palabras": [
+    {
+     "t": "El",
+     "ini": 1.99,
+     "fin": 2.087
+    },
+    {
+     "t": "gas",
+     "ini": 2.097,
+     "fin": 2.26
+    },
+    {
+     "t": "llega",
+     "ini": 2.271,
+     "fin": 2.467
+    },
+    {
+     "t": "a",
+     "ini": 2.478,
+     "fin": 2.528
+    },
+    {
+     "t": "la",
+     "ini": 2.51,
+     "fin": 2.608
+    },
+    {
+     "t": "puerta",
+     "ini": 2.619,
+     "fin": 2.891
+    },
+    {
+     "t": "de",
+     "ini": 2.902,
+     "fin": 2.978
+    },
+    {
+     "t": "salida,",
+     "ini": 2.989,
+     "fin": 3.42
+    },
+    {
+     "t": "y",
+     "ini": 3.673,
+     "fin": 3.723
+    },
+    {
+     "t": "tú",
+     "ini": 3.706,
+     "fin": 3.793
+    },
+    {
+     "t": "la",
+     "ini": 3.804,
+     "fin": 3.902
+    },
+    {
+     "t": "cierras",
+     "ini": 3.913,
+     "fin": 4.239
+    },
+    {
+     "t": "con",
+     "ini": 4.25,
+     "fin": 4.434
+    },
+    {
+     "t": "todas",
+     "ini": 4.445,
+     "fin": 4.684
+    },
+    {
+     "t": "tus",
+     "ini": 4.695,
+     "fin": 4.847
+    },
+    {
+     "t": "fuerzas.",
+     "ini": 4.858,
+     "fin": 5.41
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "texto": "Así que da media vuelta y se queda atrapado en el intestino. Por eso te hinchas.",
+   "ini": 5.71,
+   "fin": 9.28,
+   "palabras": [
+    {
+     "t": "Así",
+     "ini": 5.71,
+     "fin": 5.893
+    },
+    {
+     "t": "que",
+     "ini": 5.904,
+     "fin": 6.002
+    },
+    {
+     "t": "da",
+     "ini": 6.013,
+     "fin": 6.111
+    },
+    {
+     "t": "media",
+     "ini": 6.122,
+     "fin": 6.372
+    },
+    {
+     "t": "vuelta",
+     "ini": 6.383,
+     "fin": 6.654
+    },
+    {
+     "t": "y",
+     "ini": 6.665,
+     "fin": 6.72
+    },
+    {
+     "t": "se",
+     "ini": 6.73,
+     "fin": 6.839
+    },
+    {
+     "t": "queda",
+     "ini": 6.85,
+     "fin": 7.057
+    },
+    {
+     "t": "atrapado",
+     "ini": 7.067,
+     "fin": 7.437
+    },
+    {
+     "t": "en",
+     "ini": 7.448,
+     "fin": 7.513
+    },
+    {
+     "t": "el",
+     "ini": 7.524,
+     "fin": 7.6
+    },
+    {
+     "t": "intestino.",
+     "ini": 7.611,
+     "fin": 8.13
+    },
+    {
+     "t": "Por",
+     "ini": 8.41,
+     "fin": 8.481
+    },
+    {
+     "t": "eso",
+     "ini": 8.492,
+     "fin": 8.655
+    },
+    {
+     "t": "te",
+     "ini": 8.666,
+     "fin": 8.764
+    },
+    {
+     "t": "hinchas.",
+     "ini": 8.775,
+     "fin": 9.28
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "texto": "Y ahí pasa algo rarísimo: una parte atraviesa la pared y se mete en tu sangre.",
+   "ini": 9.58,
+   "fin": 13.08,
+   "palabras": [
+    {
+     "t": "Y",
+     "ini": 9.58,
+     "fin": 9.633
+    },
+    {
+     "t": "ahí",
+     "ini": 9.644,
+     "fin": 9.785
+    },
+    {
+     "t": "pasa",
+     "ini": 9.796,
+     "fin": 10.057
+    },
+    {
+     "t": "algo",
+     "ini": 10.068,
+     "fin": 10.231
+    },
+    {
+     "t": "rarísimo:",
+     "ini": 10.242,
+     "fin": 10.731
+    },
+    {
+     "t": "una",
+     "ini": 10.97,
+     "fin": 11.09
+    },
+    {
+     "t": "parte",
+     "ini": 11.1,
+     "fin": 11.318
+    },
+    {
+     "t": "atraviesa",
+     "ini": 11.329,
+     "fin": 11.709
+    },
+    {
+     "t": "la",
+     "ini": 11.72,
+     "fin": 11.796
+    },
+    {
+     "t": "pared",
+     "ini": 11.807,
+     "fin": 12.024
+    },
+    {
+     "t": "y",
+     "ini": 12.035,
+     "fin": 12.085
+    },
+    {
+     "t": "se",
+     "ini": 12.079,
+     "fin": 12.187
+    },
+    {
+     "t": "mete",
+     "ini": 12.198,
+     "fin": 12.405
+    },
+    {
+     "t": "en",
+     "ini": 12.416,
+     "fin": 12.503
+    },
+    {
+     "t": "tu",
+     "ini": 12.513,
+     "fin": 12.6
+    },
+    {
+     "t": "sangre.",
+     "ini": 12.611,
+     "fin": 13.057
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "texto": "Viaja por tus venas como en un tobogán.",
+   "ini": 13.38,
+   "fin": 15.14,
+   "palabras": [
+    {
+     "t": "Viaja",
+     "ini": 13.38,
+     "fin": 13.667
+    },
+    {
+     "t": "por",
+     "ini": 13.678,
+     "fin": 13.808
+    },
+    {
+     "t": "tus",
+     "ini": 13.819,
+     "fin": 13.95
+    },
+    {
+     "t": "venas",
+     "ini": 13.961,
+     "fin": 14.222
+    },
+    {
+     "t": "como",
+     "ini": 14.232,
+     "fin": 14.406
+    },
+    {
+     "t": "en",
+     "ini": 14.417,
+     "fin": 14.493
+    },
+    {
+     "t": "un",
+     "ini": 14.504,
+     "fin": 14.602
+    },
+    {
+     "t": "tobogán.",
+     "ini": 14.613,
+     "fin": 15.135
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "texto": "Llega hasta los pulmones.",
+   "ini": 15.44,
+   "fin": 16.64,
+   "palabras": [
+    {
+     "t": "Llega",
+     "ini": 15.44,
+     "fin": 15.674
+    },
+    {
+     "t": "hasta",
+     "ini": 15.685,
+     "fin": 15.848
+    },
+    {
+     "t": "los",
+     "ini": 15.858,
+     "fin": 16.0
+    },
+    {
+     "t": "pulmones.",
+     "ini": 16.011,
+     "fin": 16.63
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "texto": "Y sale por tu boca, cuando respiras.",
+   "ini": 16.94,
+   "fin": 18.93,
+   "palabras": [
+    {
+     "t": "Y",
+     "ini": 16.94,
+     "fin": 16.999
+    },
+    {
+     "t": "sale",
+     "ini": 17.01,
+     "fin": 17.249
+    },
+    {
+     "t": "por",
+     "ini": 17.26,
+     "fin": 17.401
+    },
+    {
+     "t": "tu",
+     "ini": 17.412,
+     "fin": 17.51
+    },
+    {
+     "t": "boca,",
+     "ini": 17.521,
+     "fin": 17.825
+    },
+    {
+     "t": "cuando",
+     "ini": 18.13,
+     "fin": 18.292
+    },
+    {
+     "t": "respiras.",
+     "ini": 18.303,
+     "fin": 18.93
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "texto": "El resto espera a que te descuides. Y de noche, dormido, tu cuerpo sigue fabricando más.",
+   "ini": 19.23,
+   "fin": 23.91,
+   "palabras": [
+    {
+     "t": "El",
+     "ini": 19.23,
+     "fin": 19.332
+    },
+    {
+     "t": "resto",
+     "ini": 19.343,
+     "fin": 19.604
+    },
+    {
+     "t": "espera",
+     "ini": 19.615,
+     "fin": 19.898
+    },
+    {
+     "t": "a",
+     "ini": 19.908,
+     "fin": 19.958
+    },
+    {
+     "t": "que",
+     "ini": 19.963,
+     "fin": 20.072
+    },
+    {
+     "t": "te",
+     "ini": 20.082,
+     "fin": 20.169
+    },
+    {
+     "t": "descuides.",
+     "ini": 20.18,
+     "fin": 20.75
+    },
+    {
+     "t": "Y",
+     "ini": 21.03,
+     "fin": 21.08
+    },
+    {
+     "t": "de",
+     "ini": 21.059,
+     "fin": 21.157
+    },
+    {
+     "t": "noche,",
+     "ini": 21.168,
+     "fin": 21.505
+    },
+    {
+     "t": "dormido,",
+     "ini": 21.74,
+     "fin": 22.16
+    },
+    {
+     "t": "tu",
+     "ini": 22.44,
+     "fin": 22.49
+    },
+    {
+     "t": "cuerpo",
+     "ini": 22.483,
+     "fin": 22.798
+    },
+    {
+     "t": "sigue",
+     "ini": 22.809,
+     "fin": 23.037
+    },
+    {
+     "t": "fabricando",
+     "ini": 23.048,
+     "fin": 23.494
+    },
+    {
+     "t": "más.",
+     "ini": 23.505,
+     "fin": 23.907
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "texto": "Así que si alguien te habla muy de cerca y pone cara rara...",
+   "ini": 24.21,
+   "fin": 26.64,
+   "palabras": [
+    {
+     "t": "Así",
+     "ini": 24.21,
+     "fin": 24.399
+    },
+    {
+     "t": "que",
+     "ini": 24.41,
+     "fin": 24.508
+    },
+    {
+     "t": "si",
+     "ini": 24.519,
+     "fin": 24.649
+    },
+    {
+     "t": "alguien",
+     "ini": 24.66,
+     "fin": 24.888
+    },
+    {
+     "t": "te",
+     "ini": 24.899,
+     "fin": 24.986
+    },
+    {
+     "t": "habla",
+     "ini": 24.997,
+     "fin": 25.16
+    },
+    {
+     "t": "muy",
+     "ini": 25.171,
+     "fin": 25.312
+    },
+    {
+     "t": "de",
+     "ini": 25.323,
+     "fin": 25.41
+    },
+    {
+     "t": "cerca",
+     "ini": 25.421,
+     "fin": 25.736
+    },
+    {
+     "t": "y",
+     "ini": 25.747,
+     "fin": 25.812
+    },
+    {
+     "t": "pone",
+     "ini": 25.823,
+     "fin": 26.041
+    },
+    {
+     "t": "cara",
+     "ini": 26.052,
+     "fin": 26.236
+    },
+    {
+     "t": "rara...",
+     "ini": 26.247,
+     "fin": 26.617
+    }
+   ]
+  }
+ ]
+}

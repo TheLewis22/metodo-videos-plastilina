@@ -1,0 +1,16 @@
+# Todo esto se genera al hacer un video, no se guarda en el repositorio
+__pycache__/
+plasti/
+plasti_prueba/
+plasti_rotas/
+plasti_v*/
+logs/
+voz/
+sfx/*.wav
+*.wav
+*.mp3
+*.mp4
+hoja*.jpg
+portada-*.jpg
+.env
+.claude/

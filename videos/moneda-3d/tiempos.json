@@ -1,0 +1,652 @@
+{
+ "duracion": 32.48,
+ "lineas": [
+  {
+   "n": 1,
+   "texto": "Te acabas de tragar una moneda. ¿Por dónde va a salir?",
+   "ini": 0.03,
+   "fin": 2.5,
+   "palabras": [
+    {
+     "t": "Te",
+     "ini": 0.03,
+     "fin": 0.08
+    },
+    {
+     "t": "acabas",
+     "ini": 0.084,
+     "fin": 0.41
+    },
+    {
+     "t": "de",
+     "ini": 0.421,
+     "fin": 0.497
+    },
+    {
+     "t": "tragar",
+     "ini": 0.508,
+     "fin": 0.78
+    },
+    {
+     "t": "una",
+     "ini": 0.79,
+     "fin": 0.921
+    },
+    {
+     "t": "moneda.",
+     "ini": 0.932,
+     "fin": 1.33
+    },
+    {
+     "t": "¿Por",
+     "ini": 1.61,
+     "fin": 1.682
+    },
+    {
+     "t": "dónde",
+     "ini": 1.693,
+     "fin": 1.877
+    },
+    {
+     "t": "va",
+     "ini": 1.888,
+     "fin": 1.986
+    },
+    {
+     "t": "a",
+     "ini": 1.997,
+     "fin": 2.047
+    },
+    {
+     "t": "salir?",
+     "ini": 2.04,
+     "fin": 2.453
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "texto": "Si es grande, se atora aquí, en el esófago. Y si pasa un día ahí, un médico tiene que sacarla.",
+   "ini": 2.8,
+   "fin": 7.94,
+   "palabras": [
+    {
+     "t": "Si",
+     "ini": 2.8,
+     "fin": 2.915
+    },
+    {
+     "t": "es",
+     "ini": 2.926,
+     "fin": 3.024
+    },
+    {
+     "t": "grande,",
+     "ini": 3.035,
+     "fin": 3.382
+    },
+    {
+     "t": "se",
+     "ini": 3.59,
+     "fin": 3.654
+    },
+    {
+     "t": "atora",
+     "ini": 3.665,
+     "fin": 3.904
+    },
+    {
+     "t": "aquí,",
+     "ini": 3.915,
+     "fin": 4.198
+    },
+    {
+     "t": "en",
+     "ini": 4.46,
+     "fin": 4.524
+    },
+    {
+     "t": "el",
+     "ini": 4.535,
+     "fin": 4.611
+    },
+    {
+     "t": "esófago.",
+     "ini": 4.622,
+     "fin": 5.12
+    },
+    {
+     "t": "Y",
+     "ini": 5.4,
+     "fin": 5.45
+    },
+    {
+     "t": "si",
+     "ini": 5.424,
+     "fin": 5.555
+    },
+    {
+     "t": "pasa",
+     "ini": 5.565,
+     "fin": 5.805
+    },
+    {
+     "t": "un",
+     "ini": 5.815,
+     "fin": 5.924
+    },
+    {
+     "t": "día",
+     "ini": 5.935,
+     "fin": 6.12
+    },
+    {
+     "t": "ahí,",
+     "ini": 6.131,
+     "fin": 6.337
+    },
+    {
+     "t": "un",
+     "ini": 6.62,
+     "fin": 6.685
+    },
+    {
+     "t": "médico",
+     "ini": 6.696,
+     "fin": 7.033
+    },
+    {
+     "t": "tiene",
+     "ini": 7.044,
+     "fin": 7.261
+    },
+    {
+     "t": "que",
+     "ini": 7.272,
+     "fin": 7.359
+    },
+    {
+     "t": "sacarla.",
+     "ini": 7.37,
+     "fin": 7.924
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "texto": "Si baja, cae al estómago. El ácido la ataca, pero casi nunca la vence.",
+   "ini": 8.24,
+   "fin": 12.28,
+   "palabras": [
+    {
+     "t": "Si",
+     "ini": 8.24,
+     "fin": 8.36
+    },
+    {
+     "t": "baja,",
+     "ini": 8.371,
+     "fin": 8.697
+    },
+    {
+     "t": "cae",
+     "ini": 9.0,
+     "fin": 9.148
+    },
+    {
+     "t": "al",
+     "ini": 9.159,
+     "fin": 9.235
+    },
+    {
+     "t": "estómago.",
+     "ini": 9.246,
+     "fin": 9.74
+    },
+    {
+     "t": "El",
+     "ini": 10.02,
+     "fin": 10.089
+    },
+    {
+     "t": "ácido",
+     "ini": 10.1,
+     "fin": 10.361
+    },
+    {
+     "t": "la",
+     "ini": 10.372,
+     "fin": 10.459
+    },
+    {
+     "t": "ataca,",
+     "ini": 10.47,
+     "fin": 10.828
+    },
+    {
+     "t": "pero",
+     "ini": 11.09,
+     "fin": 11.198
+    },
+    {
+     "t": "casi",
+     "ini": 11.209,
+     "fin": 11.459
+    },
+    {
+     "t": "nunca",
+     "ini": 11.47,
+     "fin": 11.698
+    },
+    {
+     "t": "la",
+     "ini": 11.709,
+     "fin": 11.785
+    },
+    {
+     "t": "vence.",
+     "ini": 11.796,
+     "fin": 12.263
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "texto": "Luego la empujan metros y metros de intestino.",
+   "ini": 12.58,
+   "fin": 14.67,
+   "palabras": [
+    {
+     "t": "Luego",
+     "ini": 12.58,
+     "fin": 12.813
+    },
+    {
+     "t": "la",
+     "ini": 12.824,
+     "fin": 12.9
+    },
+    {
+     "t": "empujan",
+     "ini": 12.911,
+     "fin": 13.302
+    },
+    {
+     "t": "metros",
+     "ini": 13.313,
+     "fin": 13.65
+    },
+    {
+     "t": "y",
+     "ini": 13.661,
+     "fin": 13.711
+    },
+    {
+     "t": "metros",
+     "ini": 13.715,
+     "fin": 13.998
+    },
+    {
+     "t": "de",
+     "ini": 14.008,
+     "fin": 14.063
+    },
+    {
+     "t": "intestino.",
+     "ini": 14.074,
+     "fin": 14.67
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "texto": "Y días después, clin. Sale por donde ya te imaginas.",
+   "ini": 14.97,
+   "fin": 18.01,
+   "palabras": [
+    {
+     "t": "Y",
+     "ini": 14.97,
+     "fin": 15.03
+    },
+    {
+     "t": "días",
+     "ini": 15.041,
+     "fin": 15.269
+    },
+    {
+     "t": "después,",
+     "ini": 15.28,
+     "fin": 15.72
+    },
+    {
+     "t": "clin.",
+     "ini": 16.0,
+     "fin": 16.26
+    },
+    {
+     "t": "Sale",
+     "ini": 16.54,
+     "fin": 16.754
+    },
+    {
+     "t": "por",
+     "ini": 16.765,
+     "fin": 16.906
+    },
+    {
+     "t": "donde",
+     "ini": 16.917,
+     "fin": 17.113
+    },
+    {
+     "t": "ya",
+     "ini": 17.123,
+     "fin": 17.243
+    },
+    {
+     "t": "te",
+     "ini": 17.254,
+     "fin": 17.341
+    },
+    {
+     "t": "imaginas.",
+     "ini": 17.352,
+     "fin": 18.01
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "texto": "Pero hay algo que se ve casi igual y no es una moneda.",
+   "ini": 18.31,
+   "fin": 20.63,
+   "palabras": [
+    {
+     "t": "Pero",
+     "ini": 18.31,
+     "fin": 18.45
+    },
+    {
+     "t": "hay",
+     "ini": 18.461,
+     "fin": 18.559
+    },
+    {
+     "t": "algo",
+     "ini": 18.57,
+     "fin": 18.743
+    },
+    {
+     "t": "que",
+     "ini": 18.754,
+     "fin": 18.863
+    },
+    {
+     "t": "se",
+     "ini": 18.874,
+     "fin": 18.972
+    },
+    {
+     "t": "ve",
+     "ini": 18.983,
+     "fin": 19.091
+    },
+    {
+     "t": "casi",
+     "ini": 19.102,
+     "fin": 19.396
+    },
+    {
+     "t": "igual",
+     "ini": 19.407,
+     "fin": 19.667
+    },
+    {
+     "t": "y",
+     "ini": 19.678,
+     "fin": 19.728
+    },
+    {
+     "t": "no",
+     "ini": 19.722,
+     "fin": 19.852
+    },
+    {
+     "t": "es",
+     "ini": 19.863,
+     "fin": 19.972
+    },
+    {
+     "t": "una",
+     "ini": 19.983,
+     "fin": 20.113
+    },
+    {
+     "t": "moneda.",
+     "ini": 20.124,
+     "fin": 20.624
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "texto": "Una pila de botón. Atorada en el esófago, puede quemarte por dentro en solo dos horas.",
+   "ini": 20.93,
+   "fin": 25.29,
+   "palabras": [
+    {
+     "t": "Una",
+     "ini": 20.93,
+     "fin": 21.087
+    },
+    {
+     "t": "pila",
+     "ini": 21.098,
+     "fin": 21.304
+    },
+    {
+     "t": "de",
+     "ini": 21.315,
+     "fin": 21.38
+    },
+    {
+     "t": "botón.",
+     "ini": 21.391,
+     "fin": 21.81
+    },
+    {
+     "t": "Atorada",
+     "ini": 22.09,
+     "fin": 22.388
+    },
+    {
+     "t": "en",
+     "ini": 22.399,
+     "fin": 22.465
+    },
+    {
+     "t": "el",
+     "ini": 22.475,
+     "fin": 22.541
+    },
+    {
+     "t": "esófago,",
+     "ini": 22.552,
+     "fin": 23.06
+    },
+    {
+     "t": "puede",
+     "ini": 23.34,
+     "fin": 23.475
+    },
+    {
+     "t": "quemarte",
+     "ini": 23.486,
+     "fin": 23.856
+    },
+    {
+     "t": "por",
+     "ini": 23.867,
+     "fin": 24.008
+    },
+    {
+     "t": "dentro",
+     "ini": 24.019,
+     "fin": 24.28
+    },
+    {
+     "t": "en",
+     "ini": 24.291,
+     "fin": 24.399
+    },
+    {
+     "t": "solo",
+     "ini": 24.41,
+     "fin": 24.628
+    },
+    {
+     "t": "dos",
+     "ini": 24.638,
+     "fin": 24.823
+    },
+    {
+     "t": "horas.",
+     "ini": 24.834,
+     "fin": 25.28
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "texto": "En la radiografía, los médicos buscan un detalle: la pila suele tener doble borde.",
+   "ini": 25.59,
+   "fin": 29.69,
+   "palabras": [
+    {
+     "t": "En",
+     "ini": 25.59,
+     "fin": 25.65
+    },
+    {
+     "t": "la",
+     "ini": 25.661,
+     "fin": 25.726
+    },
+    {
+     "t": "radiografía,",
+     "ini": 25.737,
+     "fin": 26.356
+    },
+    {
+     "t": "los",
+     "ini": 26.61,
+     "fin": 26.737
+    },
+    {
+     "t": "médicos",
+     "ini": 26.748,
+     "fin": 27.117
+    },
+    {
+     "t": "buscan",
+     "ini": 27.128,
+     "fin": 27.432
+    },
+    {
+     "t": "un",
+     "ini": 27.443,
+     "fin": 27.519
+    },
+    {
+     "t": "detalle:",
+     "ini": 27.53,
+     "fin": 27.943
+    },
+    {
+     "t": "la",
+     "ini": 28.18,
+     "fin": 28.269
+    },
+    {
+     "t": "pila",
+     "ini": 28.28,
+     "fin": 28.519
+    },
+    {
+     "t": "suele",
+     "ini": 28.53,
+     "fin": 28.769
+    },
+    {
+     "t": "tener",
+     "ini": 28.78,
+     "fin": 29.041
+    },
+    {
+     "t": "doble",
+     "ini": 29.052,
+     "fin": 29.258
+    },
+    {
+     "t": "borde.",
+     "ini": 29.269,
+     "fin": 29.682
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "texto": "Así que piénsalo bien. ¿Seguro que era una moneda?",
+   "ini": 29.99,
+   "fin": 32.44,
+   "palabras": [
+    {
+     "t": "Así",
+     "ini": 29.99,
+     "fin": 30.152
+    },
+    {
+     "t": "que",
+     "ini": 30.163,
+     "fin": 30.282
+    },
+    {
+     "t": "piénsalo",
+     "ini": 30.293,
+     "fin": 30.641
+    },
+    {
+     "t": "bien.",
+     "ini": 30.652,
+     "fin": 30.95
+    },
+    {
+     "t": "¿Seguro",
+     "ini": 31.23,
+     "fin": 31.52
+    },
+    {
+     "t": "que",
+     "ini": 31.531,
+     "fin": 31.662
+    },
+    {
+     "t": "era",
+     "ini": 31.673,
+     "fin": 31.803
+    },
+    {
+     "t": "una",
+     "ini": 31.814,
+     "fin": 31.944
+    },
+    {
+     "t": "moneda?",
+     "ini": 31.955,
+     "fin": 32.412
+    }
+   ]
+  }
+ ]
+}

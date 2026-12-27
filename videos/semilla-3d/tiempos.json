@@ -1,0 +1,632 @@
+{
+ "duracion": 31.03,
+ "lineas": [
+  {
+   "n": 1,
+   "texto": "Te tragaste una semilla de sandía. ¿Te va a crecer una planta?",
+   "ini": 0.03,
+   "fin": 2.77,
+   "palabras": [
+    {
+     "t": "Te",
+     "ini": 0.03,
+     "fin": 0.08
+    },
+    {
+     "t": "tragaste",
+     "ini": 0.083,
+     "fin": 0.431
+    },
+    {
+     "t": "una",
+     "ini": 0.442,
+     "fin": 0.572
+    },
+    {
+     "t": "semilla",
+     "ini": 0.583,
+     "fin": 0.909
+    },
+    {
+     "t": "de",
+     "ini": 0.92,
+     "fin": 0.985
+    },
+    {
+     "t": "sandía.",
+     "ini": 0.996,
+     "fin": 1.42
+    },
+    {
+     "t": "¿Te",
+     "ini": 1.7,
+     "fin": 1.75
+    },
+    {
+     "t": "va",
+     "ini": 1.723,
+     "fin": 1.81
+    },
+    {
+     "t": "a",
+     "ini": 1.82,
+     "fin": 1.87
+    },
+    {
+     "t": "crecer",
+     "ini": 1.875,
+     "fin": 2.147
+    },
+    {
+     "t": "una",
+     "ini": 2.157,
+     "fin": 2.288
+    },
+    {
+     "t": "planta?",
+     "ini": 2.299,
+     "fin": 2.755
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "texto": "Primero, un tubo la aprieta y la empuja hacia abajo.",
+   "ini": 3.07,
+   "fin": 5.56,
+   "palabras": [
+    {
+     "t": "Primero,",
+     "ini": 3.07,
+     "fin": 3.427
+    },
+    {
+     "t": "un",
+     "ini": 3.67,
+     "fin": 3.764
+    },
+    {
+     "t": "tubo",
+     "ini": 3.775,
+     "fin": 3.96
+    },
+    {
+     "t": "la",
+     "ini": 3.971,
+     "fin": 4.047
+    },
+    {
+     "t": "aprieta",
+     "ini": 4.058,
+     "fin": 4.395
+    },
+    {
+     "t": "y",
+     "ini": 4.406,
+     "fin": 4.456
+    },
+    {
+     "t": "la",
+     "ini": 4.449,
+     "fin": 4.525
+    },
+    {
+     "t": "empuja",
+     "ini": 4.536,
+     "fin": 4.884
+    },
+    {
+     "t": "hacia",
+     "ini": 4.895,
+     "fin": 5.08
+    },
+    {
+     "t": "abajo.",
+     "ini": 5.09,
+     "fin": 5.558
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "texto": "Cae en un lago de ácido, pero su cáscara aguanta.",
+   "ini": 5.86,
+   "fin": 8.34,
+   "palabras": [
+    {
+     "t": "Cae",
+     "ini": 5.86,
+     "fin": 6.039
+    },
+    {
+     "t": "en",
+     "ini": 6.05,
+     "fin": 6.137
+    },
+    {
+     "t": "un",
+     "ini": 6.148,
+     "fin": 6.246
+    },
+    {
+     "t": "lago",
+     "ini": 6.257,
+     "fin": 6.463
+    },
+    {
+     "t": "de",
+     "ini": 6.474,
+     "fin": 6.572
+    },
+    {
+     "t": "ácido,",
+     "ini": 6.583,
+     "fin": 6.98
+    },
+    {
+     "t": "pero",
+     "ini": 7.26,
+     "fin": 7.355
+    },
+    {
+     "t": "su",
+     "ini": 7.365,
+     "fin": 7.463
+    },
+    {
+     "t": "cáscara",
+     "ini": 7.474,
+     "fin": 7.778
+    },
+    {
+     "t": "aguanta.",
+     "ini": 7.789,
+     "fin": 8.34
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "texto": "Recorre un túnel larguísimo y, en unas veinte a treinta horas, está afuera.",
+   "ini": 8.64,
+   "fin": 12.32,
+   "palabras": [
+    {
+     "t": "Recorre",
+     "ini": 8.64,
+     "fin": 9.036
+    },
+    {
+     "t": "un",
+     "ini": 9.047,
+     "fin": 9.155
+    },
+    {
+     "t": "túnel",
+     "ini": 9.166,
+     "fin": 9.395
+    },
+    {
+     "t": "larguísimo",
+     "ini": 9.405,
+     "fin": 9.949
+    },
+    {
+     "t": "y,",
+     "ini": 9.96,
+     "fin": 10.01
+    },
+    {
+     "t": "en",
+     "ini": 10.28,
+     "fin": 10.351
+    },
+    {
+     "t": "unas",
+     "ini": 10.362,
+     "fin": 10.558
+    },
+    {
+     "t": "veinte",
+     "ini": 10.568,
+     "fin": 10.808
+    },
+    {
+     "t": "a",
+     "ini": 10.818,
+     "fin": 10.868
+    },
+    {
+     "t": "treinta",
+     "ini": 10.862,
+     "fin": 11.123
+    },
+    {
+     "t": "horas,",
+     "ini": 11.134,
+     "fin": 11.438
+    },
+    {
+     "t": "está",
+     "ini": 11.64,
+     "fin": 11.797
+    },
+    {
+     "t": "afuera.",
+     "ini": 11.808,
+     "fin": 12.308
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "texto": "Entonces es mentira, ¿no? Casi.",
+   "ini": 12.62,
+   "fin": 14.73,
+   "palabras": [
+    {
+     "t": "Entonces",
+     "ini": 12.62,
+     "fin": 13.043
+    },
+    {
+     "t": "es",
+     "ini": 13.053,
+     "fin": 13.151
+    },
+    {
+     "t": "mentira,",
+     "ini": 13.162,
+     "fin": 13.575
+    },
+    {
+     "t": "¿no?",
+     "ini": 13.85,
+     "fin": 14.05
+    },
+    {
+     "t": "Casi.",
+     "ini": 14.33,
+     "fin": 14.684
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "texto": "En dos mil diez, un hombre de setenta y cinco años llegó al hospital con un pulmón colapsado. Los médicos temían un cáncer.",
+   "ini": 15.03,
+   "fin": 20.73,
+   "palabras": [
+    {
+     "t": "En",
+     "ini": 15.03,
+     "fin": 15.112
+    },
+    {
+     "t": "dos",
+     "ini": 15.122,
+     "fin": 15.264
+    },
+    {
+     "t": "mil",
+     "ini": 15.275,
+     "fin": 15.405
+    },
+    {
+     "t": "diez,",
+     "ini": 15.416,
+     "fin": 15.65
+    },
+    {
+     "t": "un",
+     "ini": 15.9,
+     "fin": 15.97
+    },
+    {
+     "t": "hombre",
+     "ini": 15.981,
+     "fin": 16.166
+    },
+    {
+     "t": "de",
+     "ini": 16.177,
+     "fin": 16.253
+    },
+    {
+     "t": "setenta",
+     "ini": 16.264,
+     "fin": 16.579
+    },
+    {
+     "t": "y",
+     "ini": 16.59,
+     "fin": 16.64
+    },
+    {
+     "t": "cinco",
+     "ini": 16.644,
+     "fin": 16.916
+    },
+    {
+     "t": "años",
+     "ini": 16.927,
+     "fin": 17.155
+    },
+    {
+     "t": "llegó",
+     "ini": 17.166,
+     "fin": 17.394
+    },
+    {
+     "t": "al",
+     "ini": 17.405,
+     "fin": 17.481
+    },
+    {
+     "t": "hospital",
+     "ini": 17.492,
+     "fin": 17.872
+    },
+    {
+     "t": "con",
+     "ini": 17.883,
+     "fin": 18.025
+    },
+    {
+     "t": "un",
+     "ini": 18.035,
+     "fin": 18.144
+    },
+    {
+     "t": "pulmón",
+     "ini": 18.155,
+     "fin": 18.459
+    },
+    {
+     "t": "colapsado.",
+     "ini": 18.47,
+     "fin": 19.01
+    },
+    {
+     "t": "Los",
+     "ini": 19.29,
+     "fin": 19.411
+    },
+    {
+     "t": "médicos",
+     "ini": 19.422,
+     "fin": 19.78
+    },
+    {
+     "t": "temían",
+     "ini": 19.791,
+     "fin": 20.106
+    },
+    {
+     "t": "un",
+     "ini": 20.117,
+     "fin": 20.215
+    },
+    {
+     "t": "cáncer.",
+     "ini": 20.226,
+     "fin": 20.73
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "texto": "Metieron una cámara y encontraron una planta.",
+   "ini": 21.03,
+   "fin": 23.1,
+   "palabras": [
+    {
+     "t": "Metieron",
+     "ini": 21.03,
+     "fin": 21.371
+    },
+    {
+     "t": "una",
+     "ini": 21.382,
+     "fin": 21.502
+    },
+    {
+     "t": "cámara",
+     "ini": 21.513,
+     "fin": 21.861
+    },
+    {
+     "t": "y",
+     "ini": 21.871,
+     "fin": 21.937
+    },
+    {
+     "t": "encontraron",
+     "ini": 21.948,
+     "fin": 22.448
+    },
+    {
+     "t": "una",
+     "ini": 22.458,
+     "fin": 22.589
+    },
+    {
+     "t": "planta.",
+     "ini": 22.6,
+     "fin": 23.1
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "texto": "Era una arveja. No se fue al estómago: se fue por el otro lado, y ahí brotó.",
+   "ini": 23.4,
+   "fin": 27.41,
+   "palabras": [
+    {
+     "t": "Era",
+     "ini": 23.4,
+     "fin": 23.557
+    },
+    {
+     "t": "una",
+     "ini": 23.568,
+     "fin": 23.731
+    },
+    {
+     "t": "arveja.",
+     "ini": 23.741,
+     "fin": 24.19
+    },
+    {
+     "t": "No",
+     "ini": 24.47,
+     "fin": 24.57
+    },
+    {
+     "t": "se",
+     "ini": 24.581,
+     "fin": 24.7
+    },
+    {
+     "t": "fue",
+     "ini": 24.711,
+     "fin": 24.853
+    },
+    {
+     "t": "al",
+     "ini": 24.863,
+     "fin": 24.929
+    },
+    {
+     "t": "estómago:",
+     "ini": 24.94,
+     "fin": 25.407
+    },
+    {
+     "t": "se",
+     "ini": 25.64,
+     "fin": 25.733
+    },
+    {
+     "t": "fue",
+     "ini": 25.744,
+     "fin": 25.885
+    },
+    {
+     "t": "por",
+     "ini": 25.896,
+     "fin": 26.026
+    },
+    {
+     "t": "el",
+     "ini": 26.037,
+     "fin": 26.113
+    },
+    {
+     "t": "otro",
+     "ini": 26.124,
+     "fin": 26.287
+    },
+    {
+     "t": "lado,",
+     "ini": 26.298,
+     "fin": 26.592
+    },
+    {
+     "t": "y",
+     "ini": 26.81,
+     "fin": 26.86
+    },
+    {
+     "t": "ahí",
+     "ini": 26.853,
+     "fin": 26.972
+    },
+    {
+     "t": "brotó.",
+     "ini": 26.983,
+     "fin": 27.41
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "texto": "En el estómago no crece. Pero, ¿seguro que se fue por ahí la tuya?",
+   "ini": 27.71,
+   "fin": 30.99,
+   "palabras": [
+    {
+     "t": "En",
+     "ini": 27.71,
+     "fin": 27.791
+    },
+    {
+     "t": "el",
+     "ini": 27.802,
+     "fin": 27.889
+    },
+    {
+     "t": "estómago",
+     "ini": 27.9,
+     "fin": 28.313
+    },
+    {
+     "t": "no",
+     "ini": 28.324,
+     "fin": 28.433
+    },
+    {
+     "t": "crece.",
+     "ini": 28.444,
+     "fin": 28.8
+    },
+    {
+     "t": "Pero,",
+     "ini": 29.08,
+     "fin": 29.273
+    },
+    {
+     "t": "¿seguro",
+     "ini": 29.51,
+     "fin": 29.806
+    },
+    {
+     "t": "que",
+     "ini": 29.816,
+     "fin": 29.903
+    },
+    {
+     "t": "se",
+     "ini": 29.914,
+     "fin": 30.034
+    },
+    {
+     "t": "fue",
+     "ini": 30.045,
+     "fin": 30.197
+    },
+    {
+     "t": "por",
+     "ini": 30.208,
+     "fin": 30.338
+    },
+    {
+     "t": "ahí",
+     "ini": 30.349,
+     "fin": 30.458
+    },
+    {
+     "t": "la",
+     "ini": 30.469,
+     "fin": 30.566
+    },
+    {
+     "t": "tuya?",
+     "ini": 30.577,
+     "fin": 30.958
+    }
+   ]
+  }
+ ]
+}

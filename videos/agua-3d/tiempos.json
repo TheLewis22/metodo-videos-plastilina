@@ -1,0 +1,647 @@
+{
+ "duracion": 32.25,
+ "lineas": [
+  {
+   "n": 1,
+   "texto": "El agua se te fue por el otro lado. ¿Dónde cayó?",
+   "ini": 0.03,
+   "fin": 2.35,
+   "palabras": [
+    {
+     "t": "El",
+     "ini": 0.03,
+     "fin": 0.127
+    },
+    {
+     "t": "agua",
+     "ini": 0.138,
+     "fin": 0.323
+    },
+    {
+     "t": "se",
+     "ini": 0.334,
+     "fin": 0.443
+    },
+    {
+     "t": "te",
+     "ini": 0.453,
+     "fin": 0.573
+    },
+    {
+     "t": "fue",
+     "ini": 0.584,
+     "fin": 0.736
+    },
+    {
+     "t": "por",
+     "ini": 0.747,
+     "fin": 0.877
+    },
+    {
+     "t": "el",
+     "ini": 0.888,
+     "fin": 0.964
+    },
+    {
+     "t": "otro",
+     "ini": 0.975,
+     "fin": 1.138
+    },
+    {
+     "t": "lado.",
+     "ini": 1.149,
+     "fin": 1.46
+    },
+    {
+     "t": "¿Dónde",
+     "ini": 1.74,
+     "fin": 1.906
+    },
+    {
+     "t": "cayó?",
+     "ini": 1.917,
+     "fin": 2.297
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "texto": "En tu garganta hay dos túneles: uno va al estómago y el otro, a los pulmones.",
+   "ini": 2.65,
+   "fin": 6.31,
+   "palabras": [
+    {
+     "t": "En",
+     "ini": 2.65,
+     "fin": 2.742
+    },
+    {
+     "t": "tu",
+     "ini": 2.753,
+     "fin": 2.829
+    },
+    {
+     "t": "garganta",
+     "ini": 2.84,
+     "fin": 3.21
+    },
+    {
+     "t": "hay",
+     "ini": 3.221,
+     "fin": 3.329
+    },
+    {
+     "t": "dos",
+     "ini": 3.34,
+     "fin": 3.492
+    },
+    {
+     "t": "túneles:",
+     "ini": 3.503,
+     "fin": 3.916
+    },
+    {
+     "t": "uno",
+     "ini": 4.12,
+     "fin": 4.242
+    },
+    {
+     "t": "va",
+     "ini": 4.253,
+     "fin": 4.362
+    },
+    {
+     "t": "al",
+     "ini": 4.373,
+     "fin": 4.46
+    },
+    {
+     "t": "estómago",
+     "ini": 4.471,
+     "fin": 4.916
+    },
+    {
+     "t": "y",
+     "ini": 4.927,
+     "fin": 4.981
+    },
+    {
+     "t": "el",
+     "ini": 4.992,
+     "fin": 5.079
+    },
+    {
+     "t": "otro,",
+     "ini": 5.09,
+     "fin": 5.34
+    },
+    {
+     "t": "a",
+     "ini": 5.54,
+     "fin": 5.59
+    },
+    {
+     "t": "los",
+     "ini": 5.568,
+     "fin": 5.699
+    },
+    {
+     "t": "pulmones.",
+     "ini": 5.71,
+     "fin": 6.31
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "texto": "Una tapa cierra el del aire cada vez que tragas. Pero te reíste, y llegó tarde.",
+   "ini": 6.61,
+   "fin": 10.71,
+   "palabras": [
+    {
+     "t": "Una",
+     "ini": 6.61,
+     "fin": 6.745
+    },
+    {
+     "t": "tapa",
+     "ini": 6.756,
+     "fin": 6.984
+    },
+    {
+     "t": "cierra",
+     "ini": 6.995,
+     "fin": 7.299
+    },
+    {
+     "t": "el",
+     "ini": 7.31,
+     "fin": 7.386
+    },
+    {
+     "t": "del",
+     "ini": 7.397,
+     "fin": 7.517
+    },
+    {
+     "t": "aire",
+     "ini": 7.528,
+     "fin": 7.756
+    },
+    {
+     "t": "cada",
+     "ini": 7.767,
+     "fin": 7.984
+    },
+    {
+     "t": "vez",
+     "ini": 7.995,
+     "fin": 8.18
+    },
+    {
+     "t": "que",
+     "ini": 8.191,
+     "fin": 8.288
+    },
+    {
+     "t": "tragas.",
+     "ini": 8.299,
+     "fin": 8.77
+    },
+    {
+     "t": "Pero",
+     "ini": 9.05,
+     "fin": 9.172
+    },
+    {
+     "t": "te",
+     "ini": 9.183,
+     "fin": 9.281
+    },
+    {
+     "t": "reíste,",
+     "ini": 9.292,
+     "fin": 9.737
+    },
+    {
+     "t": "y",
+     "ini": 9.98,
+     "fin": 10.03
+    },
+    {
+     "t": "llegó",
+     "ini": 10.009,
+     "fin": 10.226
+    },
+    {
+     "t": "tarde.",
+     "ini": 10.237,
+     "fin": 10.705
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "texto": "El agua toca tus cuerdas vocales y estalla la alarma.",
+   "ini": 11.01,
+   "fin": 13.4,
+   "palabras": [
+    {
+     "t": "El",
+     "ini": 11.01,
+     "fin": 11.107
+    },
+    {
+     "t": "agua",
+     "ini": 11.117,
+     "fin": 11.302
+    },
+    {
+     "t": "toca",
+     "ini": 11.313,
+     "fin": 11.52
+    },
+    {
+     "t": "tus",
+     "ini": 11.53,
+     "fin": 11.693
+    },
+    {
+     "t": "cuerdas",
+     "ini": 11.704,
+     "fin": 12.009
+    },
+    {
+     "t": "vocales",
+     "ini": 12.02,
+     "fin": 12.422
+    },
+    {
+     "t": "y",
+     "ini": 12.433,
+     "fin": 12.483
+    },
+    {
+     "t": "estalla",
+     "ini": 12.476,
+     "fin": 12.813
+    },
+    {
+     "t": "la",
+     "ini": 12.824,
+     "fin": 12.9
+    },
+    {
+     "t": "alarma.",
+     "ini": 12.911,
+     "fin": 13.4
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "texto": "Toses como un volcán. El corazón se acelera. Casi siempre, eso la expulsa.",
+   "ini": 13.7,
+   "fin": 17.87,
+   "palabras": [
+    {
+     "t": "Toses",
+     "ini": 13.7,
+     "fin": 13.945
+    },
+    {
+     "t": "como",
+     "ini": 13.955,
+     "fin": 14.14
+    },
+    {
+     "t": "un",
+     "ini": 14.151,
+     "fin": 14.249
+    },
+    {
+     "t": "volcán.",
+     "ini": 14.26,
+     "fin": 14.67
+    },
+    {
+     "t": "El",
+     "ini": 14.95,
+     "fin": 15.017
+    },
+    {
+     "t": "corazón",
+     "ini": 15.028,
+     "fin": 15.43
+    },
+    {
+     "t": "se",
+     "ini": 15.441,
+     "fin": 15.539
+    },
+    {
+     "t": "acelera.",
+     "ini": 15.55,
+     "fin": 15.99
+    },
+    {
+     "t": "Casi",
+     "ini": 16.27,
+     "fin": 16.448
+    },
+    {
+     "t": "siempre,",
+     "ini": 16.458,
+     "fin": 16.861
+    },
+    {
+     "t": "eso",
+     "ini": 16.99,
+     "fin": 17.143
+    },
+    {
+     "t": "la",
+     "ini": 17.154,
+     "fin": 17.219
+    },
+    {
+     "t": "expulsa.",
+     "ini": 17.23,
+     "fin": 17.839
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "texto": "Pero si crees que solo te pasa cuando te ríes, espera.",
+   "ini": 18.17,
+   "fin": 20.85,
+   "palabras": [
+    {
+     "t": "Pero",
+     "ini": 18.17,
+     "fin": 18.294
+    },
+    {
+     "t": "si",
+     "ini": 18.305,
+     "fin": 18.425
+    },
+    {
+     "t": "crees",
+     "ini": 18.435,
+     "fin": 18.696
+    },
+    {
+     "t": "que",
+     "ini": 18.707,
+     "fin": 18.794
+    },
+    {
+     "t": "solo",
+     "ini": 18.805,
+     "fin": 19.012
+    },
+    {
+     "t": "te",
+     "ini": 19.022,
+     "fin": 19.12
+    },
+    {
+     "t": "pasa",
+     "ini": 19.131,
+     "fin": 19.381
+    },
+    {
+     "t": "cuando",
+     "ini": 19.392,
+     "fin": 19.653
+    },
+    {
+     "t": "te",
+     "ini": 19.664,
+     "fin": 19.762
+    },
+    {
+     "t": "ríes,",
+     "ini": 19.772,
+     "fin": 20.131
+    },
+    {
+     "t": "espera.",
+     "ini": 20.34,
+     "fin": 20.827
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "texto": "En un estudio, a cinco de diez personas sanas les entró saliva en los pulmones mientras dormían.",
+   "ini": 21.15,
+   "fin": 25.51,
+   "palabras": [
+    {
+     "t": "En",
+     "ini": 21.15,
+     "fin": 21.242
+    },
+    {
+     "t": "un",
+     "ini": 21.253,
+     "fin": 21.34
+    },
+    {
+     "t": "estudio,",
+     "ini": 21.351,
+     "fin": 21.775
+    },
+    {
+     "t": "a",
+     "ini": 22.03,
+     "fin": 22.08
+    },
+    {
+     "t": "cinco",
+     "ini": 22.058,
+     "fin": 22.329
+    },
+    {
+     "t": "de",
+     "ini": 22.34,
+     "fin": 22.427
+    },
+    {
+     "t": "diez",
+     "ini": 22.438,
+     "fin": 22.623
+    },
+    {
+     "t": "personas",
+     "ini": 22.634,
+     "fin": 23.047
+    },
+    {
+     "t": "sanas",
+     "ini": 23.058,
+     "fin": 23.318
+    },
+    {
+     "t": "les",
+     "ini": 23.329,
+     "fin": 23.471
+    },
+    {
+     "t": "entró",
+     "ini": 23.482,
+     "fin": 23.688
+    },
+    {
+     "t": "saliva",
+     "ini": 23.699,
+     "fin": 24.014
+    },
+    {
+     "t": "en",
+     "ini": 24.025,
+     "fin": 24.079
+    },
+    {
+     "t": "los",
+     "ini": 24.09,
+     "fin": 24.221
+    },
+    {
+     "t": "pulmones",
+     "ini": 24.232,
+     "fin": 24.645
+    },
+    {
+     "t": "mientras",
+     "ini": 24.655,
+     "fin": 24.938
+    },
+    {
+     "t": "dormían.",
+     "ini": 24.949,
+     "fin": 25.503
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "texto": "Eran apenas unas gotitas, nada más.",
+   "ini": 25.81,
+   "fin": 27.79,
+   "palabras": [
+    {
+     "t": "Eran",
+     "ini": 25.81,
+     "fin": 25.961
+    },
+    {
+     "t": "apenas",
+     "ini": 25.972,
+     "fin": 26.309
+    },
+    {
+     "t": "unas",
+     "ini": 26.32,
+     "fin": 26.504
+    },
+    {
+     "t": "gotitas,",
+     "ini": 26.515,
+     "fin": 26.99
+    },
+    {
+     "t": "nada",
+     "ini": 27.22,
+     "fin": 27.385
+    },
+    {
+     "t": "más.",
+     "ini": 27.396,
+     "fin": 27.79
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "texto": "Esta noche, cuando te duermas, puede pasarte a ti. Y ahora tienes sed, ¿no?",
+   "ini": 28.09,
+   "fin": 32.21,
+   "palabras": [
+    {
+     "t": "Esta",
+     "ini": 28.09,
+     "fin": 28.269
+    },
+    {
+     "t": "noche,",
+     "ini": 28.28,
+     "fin": 28.66
+    },
+    {
+     "t": "cuando",
+     "ini": 28.94,
+     "fin": 29.117
+    },
+    {
+     "t": "te",
+     "ini": 29.128,
+     "fin": 29.215
+    },
+    {
+     "t": "duermas,",
+     "ini": 29.226,
+     "fin": 29.63
+    },
+    {
+     "t": "puede",
+     "ini": 29.91,
+     "fin": 30.041
+    },
+    {
+     "t": "pasarte",
+     "ini": 30.052,
+     "fin": 30.411
+    },
+    {
+     "t": "a",
+     "ini": 30.422,
+     "fin": 30.472
+    },
+    {
+     "t": "ti.",
+     "ini": 30.465,
+     "fin": 30.65
+    },
+    {
+     "t": "Y",
+     "ini": 30.93,
+     "fin": 30.98
+    },
+    {
+     "t": "ahora",
+     "ini": 30.969,
+     "fin": 31.186
+    },
+    {
+     "t": "tienes",
+     "ini": 31.197,
+     "fin": 31.469
+    },
+    {
+     "t": "sed,",
+     "ini": 31.48,
+     "fin": 31.643
+    },
+    {
+     "t": "¿no?",
+     "ini": 31.89,
+     "fin": 32.208
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,622 @@
+{
+ "duracion": 31.26,
+ "lineas": [
+  {
+   "n": 1,
+   "texto": "Tienes una astilla y no te la sacas. ¿Qué hace tu cuerpo?",
+   "ini": 0.03,
+   "fin": 2.62,
+   "palabras": [
+    {
+     "t": "Tienes",
+     "ini": 0.03,
+     "fin": 0.274
+    },
+    {
+     "t": "una",
+     "ini": 0.285,
+     "fin": 0.415
+    },
+    {
+     "t": "astilla",
+     "ini": 0.426,
+     "fin": 0.774
+    },
+    {
+     "t": "y",
+     "ini": 0.785,
+     "fin": 0.835
+    },
+    {
+     "t": "no",
+     "ini": 0.839,
+     "fin": 0.948
+    },
+    {
+     "t": "te",
+     "ini": 0.958,
+     "fin": 1.035
+    },
+    {
+     "t": "la",
+     "ini": 1.045,
+     "fin": 1.132
+    },
+    {
+     "t": "sacas.",
+     "ini": 1.143,
+     "fin": 1.58
+    },
+    {
+     "t": "¿Qué",
+     "ini": 1.86,
+     "fin": 1.91
+    },
+    {
+     "t": "hace",
+     "ini": 1.92,
+     "fin": 2.061
+    },
+    {
+     "t": "tu",
+     "ini": 2.072,
+     "fin": 2.159
+    },
+    {
+     "t": "cuerpo?",
+     "ini": 2.17,
+     "fin": 2.572
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "texto": "Suena la alarma. Tus defensas corren hacia ella como un ejército.",
+   "ini": 2.92,
+   "fin": 6.16,
+   "palabras": [
+    {
+     "t": "Suena",
+     "ini": 2.92,
+     "fin": 3.18
+    },
+    {
+     "t": "la",
+     "ini": 3.191,
+     "fin": 3.278
+    },
+    {
+     "t": "alarma.",
+     "ini": 3.289,
+     "fin": 3.71
+    },
+    {
+     "t": "Tus",
+     "ini": 3.99,
+     "fin": 4.058
+    },
+    {
+     "t": "defensas",
+     "ini": 4.069,
+     "fin": 4.493
+    },
+    {
+     "t": "corren",
+     "ini": 4.504,
+     "fin": 4.776
+    },
+    {
+     "t": "hacia",
+     "ini": 4.787,
+     "fin": 5.015
+    },
+    {
+     "t": "ella",
+     "ini": 5.026,
+     "fin": 5.2
+    },
+    {
+     "t": "como",
+     "ini": 5.21,
+     "fin": 5.395
+    },
+    {
+     "t": "un",
+     "ini": 5.406,
+     "fin": 5.504
+    },
+    {
+     "t": "ejército.",
+     "ini": 5.515,
+     "fin": 6.134
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "texto": "No pueden comérsela: es demasiado grande. Entonces hinchan todo para empujarla hacia afuera.",
+   "ini": 6.46,
+   "fin": 11.0,
+   "palabras": [
+    {
+     "t": "No",
+     "ini": 6.46,
+     "fin": 6.601
+    },
+    {
+     "t": "pueden",
+     "ini": 6.612,
+     "fin": 6.862
+    },
+    {
+     "t": "comérsela:",
+     "ini": 6.873,
+     "fin": 7.405
+    },
+    {
+     "t": "es",
+     "ini": 7.62,
+     "fin": 7.699
+    },
+    {
+     "t": "demasiado",
+     "ini": 7.71,
+     "fin": 8.101
+    },
+    {
+     "t": "grande.",
+     "ini": 8.112,
+     "fin": 8.45
+    },
+    {
+     "t": "Entonces",
+     "ini": 8.73,
+     "fin": 9.161
+    },
+    {
+     "t": "hinchan",
+     "ini": 9.172,
+     "fin": 9.455
+    },
+    {
+     "t": "todo",
+     "ini": 9.465,
+     "fin": 9.661
+    },
+    {
+     "t": "para",
+     "ini": 9.672,
+     "fin": 9.824
+    },
+    {
+     "t": "empujarla",
+     "ini": 9.835,
+     "fin": 10.302
+    },
+    {
+     "t": "hacia",
+     "ini": 10.313,
+     "fin": 10.498
+    },
+    {
+     "t": "afuera.",
+     "ini": 10.509,
+     "fin": 10.976
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "texto": "A veces funciona, y sale sola.",
+   "ini": 11.3,
+   "fin": 13.05,
+   "palabras": [
+    {
+     "t": "A",
+     "ini": 11.3,
+     "fin": 11.35
+    },
+    {
+     "t": "veces",
+     "ini": 11.353,
+     "fin": 11.625
+    },
+    {
+     "t": "funciona,",
+     "ini": 11.636,
+     "fin": 12.092
+    },
+    {
+     "t": "y",
+     "ini": 12.353,
+     "fin": 12.403
+    },
+    {
+     "t": "sale",
+     "ini": 12.397,
+     "fin": 12.625
+    },
+    {
+     "t": "sola.",
+     "ini": 12.636,
+     "fin": 13.049
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "texto": "Y si no sale, cambian de plan: la encierran detrás de un muro de células.",
+   "ini": 13.35,
+   "fin": 16.93,
+   "palabras": [
+    {
+     "t": "Y",
+     "ini": 13.35,
+     "fin": 13.4
+    },
+    {
+     "t": "si",
+     "ini": 13.409,
+     "fin": 13.518
+    },
+    {
+     "t": "no",
+     "ini": 13.528,
+     "fin": 13.637
+    },
+    {
+     "t": "sale,",
+     "ini": 13.648,
+     "fin": 13.974
+    },
+    {
+     "t": "cambian",
+     "ini": 14.26,
+     "fin": 14.487
+    },
+    {
+     "t": "de",
+     "ini": 14.498,
+     "fin": 14.585
+    },
+    {
+     "t": "plan:",
+     "ini": 14.595,
+     "fin": 14.845
+    },
+    {
+     "t": "la",
+     "ini": 15.1,
+     "fin": 15.15
+    },
+    {
+     "t": "encierran",
+     "ini": 15.161,
+     "fin": 15.53
+    },
+    {
+     "t": "detrás",
+     "ini": 15.541,
+     "fin": 15.835
+    },
+    {
+     "t": "de",
+     "ini": 15.845,
+     "fin": 15.911
+    },
+    {
+     "t": "un",
+     "ini": 15.922,
+     "fin": 16.019
+    },
+    {
+     "t": "muro",
+     "ini": 16.03,
+     "fin": 16.215
+    },
+    {
+     "t": "de",
+     "ini": 16.226,
+     "fin": 16.324
+    },
+    {
+     "t": "células.",
+     "ini": 16.335,
+     "fin": 16.93
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "texto": "Ahí se puede quedar años. A una mujer de veintitrés le encontraron una que llevaba diez años dentro.",
+   "ini": 17.23,
+   "fin": 21.81,
+   "palabras": [
+    {
+     "t": "Ahí",
+     "ini": 17.23,
+     "fin": 17.388
+    },
+    {
+     "t": "se",
+     "ini": 17.398,
+     "fin": 17.529
+    },
+    {
+     "t": "puede",
+     "ini": 17.54,
+     "fin": 17.757
+    },
+    {
+     "t": "quedar",
+     "ini": 17.768,
+     "fin": 18.018
+    },
+    {
+     "t": "años.",
+     "ini": 18.029,
+     "fin": 18.38
+    },
+    {
+     "t": "A",
+     "ini": 18.66,
+     "fin": 18.71
+    },
+    {
+     "t": "una",
+     "ini": 18.682,
+     "fin": 18.856
+    },
+    {
+     "t": "mujer",
+     "ini": 18.867,
+     "fin": 19.16
+    },
+    {
+     "t": "de",
+     "ini": 19.171,
+     "fin": 19.236
+    },
+    {
+     "t": "veintitrés",
+     "ini": 19.247,
+     "fin": 19.704
+    },
+    {
+     "t": "le",
+     "ini": 19.715,
+     "fin": 19.802
+    },
+    {
+     "t": "encontraron",
+     "ini": 19.812,
+     "fin": 20.301
+    },
+    {
+     "t": "una",
+     "ini": 20.312,
+     "fin": 20.454
+    },
+    {
+     "t": "que",
+     "ini": 20.465,
+     "fin": 20.562
+    },
+    {
+     "t": "llevaba",
+     "ini": 20.573,
+     "fin": 20.888
+    },
+    {
+     "t": "diez",
+     "ini": 20.899,
+     "fin": 21.117
+    },
+    {
+     "t": "años",
+     "ini": 21.128,
+     "fin": 21.334
+    },
+    {
+     "t": "dentro.",
+     "ini": 21.345,
+     "fin": 21.802
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "texto": "Medía dos centímetros, y ni la tomografía ni la resonancia la habían visto.",
+   "ini": 22.11,
+   "fin": 25.65,
+   "palabras": [
+    {
+     "t": "Medía",
+     "ini": 22.11,
+     "fin": 22.387
+    },
+    {
+     "t": "dos",
+     "ini": 22.398,
+     "fin": 22.561
+    },
+    {
+     "t": "centímetros,",
+     "ini": 22.572,
+     "fin": 23.192
+    },
+    {
+     "t": "y",
+     "ini": 23.41,
+     "fin": 23.46
+    },
+    {
+     "t": "ni",
+     "ini": 23.431,
+     "fin": 23.518
+    },
+    {
+     "t": "la",
+     "ini": 23.528,
+     "fin": 23.626
+    },
+    {
+     "t": "tomografía",
+     "ini": 23.637,
+     "fin": 24.148
+    },
+    {
+     "t": "ni",
+     "ini": 24.159,
+     "fin": 24.257
+    },
+    {
+     "t": "la",
+     "ini": 24.268,
+     "fin": 24.344
+    },
+    {
+     "t": "resonancia",
+     "ini": 24.355,
+     "fin": 24.865
+    },
+    {
+     "t": "la",
+     "ini": 24.876,
+     "fin": 24.941
+    },
+    {
+     "t": "habían",
+     "ini": 24.952,
+     "fin": 25.181
+    },
+    {
+     "t": "visto.",
+     "ini": 25.192,
+     "fin": 25.626
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "texto": "Y ella creía que se las había sacado todas.",
+   "ini": 25.95,
+   "fin": 28.02,
+   "palabras": [
+    {
+     "t": "Y",
+     "ini": 25.95,
+     "fin": 26.031
+    },
+    {
+     "t": "ella",
+     "ini": 26.042,
+     "fin": 26.215
+    },
+    {
+     "t": "creía",
+     "ini": 26.226,
+     "fin": 26.552
+    },
+    {
+     "t": "que",
+     "ini": 26.563,
+     "fin": 26.661
+    },
+    {
+     "t": "se",
+     "ini": 26.672,
+     "fin": 26.77
+    },
+    {
+     "t": "las",
+     "ini": 26.781,
+     "fin": 26.933
+    },
+    {
+     "t": "había",
+     "ini": 26.944,
+     "fin": 27.139
+    },
+    {
+     "t": "sacado",
+     "ini": 27.15,
+     "fin": 27.498
+    },
+    {
+     "t": "todas.",
+     "ini": 27.509,
+     "fin": 27.998
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "texto": "Así que mírate bien las manos. ¿Seguro que no te quedó ninguna?",
+   "ini": 28.32,
+   "fin": 31.22,
+   "palabras": [
+    {
+     "t": "Así",
+     "ini": 28.32,
+     "fin": 28.514
+    },
+    {
+     "t": "que",
+     "ini": 28.525,
+     "fin": 28.634
+    },
+    {
+     "t": "mírate",
+     "ini": 28.645,
+     "fin": 28.938
+    },
+    {
+     "t": "bien",
+     "ini": 28.949,
+     "fin": 29.112
+    },
+    {
+     "t": "las",
+     "ini": 29.123,
+     "fin": 29.264
+    },
+    {
+     "t": "manos.",
+     "ini": 29.275,
+     "fin": 29.65
+    },
+    {
+     "t": "¿Seguro",
+     "ini": 29.93,
+     "fin": 30.212
+    },
+    {
+     "t": "que",
+     "ini": 30.223,
+     "fin": 30.32
+    },
+    {
+     "t": "no",
+     "ini": 30.331,
+     "fin": 30.429
+    },
+    {
+     "t": "te",
+     "ini": 30.44,
+     "fin": 30.516
+    },
+    {
+     "t": "quedó",
+     "ini": 30.527,
+     "fin": 30.701
+    },
+    {
+     "t": "ninguna?",
+     "ini": 30.712,
+     "fin": 31.19
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,667 @@
+{
+ "duracion": 33.08,
+ "lineas": [
+  {
+   "n": 1,
+   "texto": "Se te clavó una espina en la garganta. ¿Comes pan para bajarla?",
+   "ini": 0.03,
+   "fin": 2.96,
+   "palabras": [
+    {
+     "t": "Se",
+     "ini": 0.03,
+     "fin": 0.15
+    },
+    {
+     "t": "te",
+     "ini": 0.161,
+     "fin": 0.248
+    },
+    {
+     "t": "clavó",
+     "ini": 0.259,
+     "fin": 0.498
+    },
+    {
+     "t": "una",
+     "ini": 0.509,
+     "fin": 0.628
+    },
+    {
+     "t": "espina",
+     "ini": 0.639,
+     "fin": 0.954
+    },
+    {
+     "t": "en",
+     "ini": 0.965,
+     "fin": 1.02
+    },
+    {
+     "t": "la",
+     "ini": 1.03,
+     "fin": 1.096
+    },
+    {
+     "t": "garganta.",
+     "ini": 1.107,
+     "fin": 1.62
+    },
+    {
+     "t": "¿Comes",
+     "ini": 1.9,
+     "fin": 2.097
+    },
+    {
+     "t": "pan",
+     "ini": 2.108,
+     "fin": 2.25
+    },
+    {
+     "t": "para",
+     "ini": 2.26,
+     "fin": 2.391
+    },
+    {
+     "t": "bajarla?",
+     "ini": 2.402,
+     "fin": 2.956
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "texto": "Puede estar aquí, en la amígdala. O más abajo, donde ya no la ves.",
+   "ini": 3.26,
+   "fin": 6.76,
+   "palabras": [
+    {
+     "t": "Puede",
+     "ini": 3.26,
+     "fin": 3.421
+    },
+    {
+     "t": "estar",
+     "ini": 3.432,
+     "fin": 3.66
+    },
+    {
+     "t": "aquí,",
+     "ini": 3.671,
+     "fin": 3.932
+    },
+    {
+     "t": "en",
+     "ini": 4.16,
+     "fin": 4.225
+    },
+    {
+     "t": "la",
+     "ini": 4.236,
+     "fin": 4.301
+    },
+    {
+     "t": "amígdala.",
+     "ini": 4.312,
+     "fin": 4.72
+    },
+    {
+     "t": "O",
+     "ini": 5.0,
+     "fin": 5.05
+    },
+    {
+     "t": "más",
+     "ini": 5.024,
+     "fin": 5.23
+    },
+    {
+     "t": "abajo,",
+     "ini": 5.241,
+     "fin": 5.622
+    },
+    {
+     "t": "donde",
+     "ini": 5.86,
+     "fin": 6.035
+    },
+    {
+     "t": "ya",
+     "ini": 6.045,
+     "fin": 6.154
+    },
+    {
+     "t": "no",
+     "ini": 6.165,
+     "fin": 6.252
+    },
+    {
+     "t": "la",
+     "ini": 6.263,
+     "fin": 6.339
+    },
+    {
+     "t": "ves.",
+     "ini": 6.35,
+     "fin": 6.752
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "texto": "Toses. Tragas saliva. Y sigue ahí.",
+   "ini": 7.06,
+   "fin": 9.2,
+   "palabras": [
+    {
+     "t": "Toses.",
+     "ini": 7.06,
+     "fin": 7.4
+    },
+    {
+     "t": "Tragas",
+     "ini": 7.68,
+     "fin": 7.904
+    },
+    {
+     "t": "saliva.",
+     "ini": 7.915,
+     "fin": 8.3
+    },
+    {
+     "t": "Y",
+     "ini": 8.58,
+     "fin": 8.63
+    },
+    {
+     "t": "sigue",
+     "ini": 8.605,
+     "fin": 8.855
+    },
+    {
+     "t": "ahí.",
+     "ini": 8.866,
+     "fin": 9.181
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "texto": "Entonces te comes un pan enorme, como te dijo tu abuela.",
+   "ini": 9.5,
+   "fin": 12.29,
+   "palabras": [
+    {
+     "t": "Entonces",
+     "ini": 9.5,
+     "fin": 9.945
+    },
+    {
+     "t": "te",
+     "ini": 9.956,
+     "fin": 10.043
+    },
+    {
+     "t": "comes",
+     "ini": 10.054,
+     "fin": 10.347
+    },
+    {
+     "t": "un",
+     "ini": 10.358,
+     "fin": 10.456
+    },
+    {
+     "t": "pan",
+     "ini": 10.467,
+     "fin": 10.608
+    },
+    {
+     "t": "enorme,",
+     "ini": 10.619,
+     "fin": 10.99
+    },
+    {
+     "t": "como",
+     "ini": 11.27,
+     "fin": 11.403
+    },
+    {
+     "t": "te",
+     "ini": 11.413,
+     "fin": 11.49
+    },
+    {
+     "t": "dijo",
+     "ini": 11.5,
+     "fin": 11.729
+    },
+    {
+     "t": "tu",
+     "ini": 11.74,
+     "fin": 11.827
+    },
+    {
+     "t": "abuela.",
+     "ini": 11.837,
+     "fin": 12.261
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "texto": "Pero no hay pruebas de que funcione. Y el pan puede empujarla más adentro o taparte el paso.",
+   "ini": 12.59,
+   "fin": 16.71,
+   "palabras": [
+    {
+     "t": "Pero",
+     "ini": 12.59,
+     "fin": 12.719
+    },
+    {
+     "t": "no",
+     "ini": 12.73,
+     "fin": 12.817
+    },
+    {
+     "t": "hay",
+     "ini": 12.828,
+     "fin": 12.915
+    },
+    {
+     "t": "pruebas",
+     "ini": 12.926,
+     "fin": 13.23
+    },
+    {
+     "t": "de",
+     "ini": 13.241,
+     "fin": 13.306
+    },
+    {
+     "t": "que",
+     "ini": 13.317,
+     "fin": 13.415
+    },
+    {
+     "t": "funcione.",
+     "ini": 13.426,
+     "fin": 13.9
+    },
+    {
+     "t": "Y",
+     "ini": 14.18,
+     "fin": 14.23
+    },
+    {
+     "t": "el",
+     "ini": 14.213,
+     "fin": 14.322
+    },
+    {
+     "t": "pan",
+     "ini": 14.333,
+     "fin": 14.529
+    },
+    {
+     "t": "puede",
+     "ini": 14.539,
+     "fin": 14.724
+    },
+    {
+     "t": "empujarla",
+     "ini": 14.735,
+     "fin": 15.192
+    },
+    {
+     "t": "más",
+     "ini": 15.202,
+     "fin": 15.387
+    },
+    {
+     "t": "adentro",
+     "ini": 15.398,
+     "fin": 15.724
+    },
+    {
+     "t": "o",
+     "ini": 15.735,
+     "fin": 15.785
+    },
+    {
+     "t": "taparte",
+     "ini": 15.789,
+     "fin": 16.148
+    },
+    {
+     "t": "el",
+     "ini": 16.159,
+     "fin": 16.235
+    },
+    {
+     "t": "paso.",
+     "ini": 16.246,
+     "fin": 16.702
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "texto": "Y algunas espinas, muy raras veces, hacen algo peor: atraviesan la pared y viajan por el cuello.",
+   "ini": 17.01,
+   "fin": 21.93,
+   "palabras": [
+    {
+     "t": "Y",
+     "ini": 17.01,
+     "fin": 17.06
+    },
+    {
+     "t": "algunas",
+     "ini": 17.063,
+     "fin": 17.389
+    },
+    {
+     "t": "espinas,",
+     "ini": 17.4,
+     "fin": 17.889
+    },
+    {
+     "t": "muy",
+     "ini": 18.15,
+     "fin": 18.313
+    },
+    {
+     "t": "raras",
+     "ini": 18.324,
+     "fin": 18.596
+    },
+    {
+     "t": "veces,",
+     "ini": 18.607,
+     "fin": 18.965
+    },
+    {
+     "t": "hacen",
+     "ini": 19.17,
+     "fin": 19.378
+    },
+    {
+     "t": "algo",
+     "ini": 19.389,
+     "fin": 19.563
+    },
+    {
+     "t": "peor:",
+     "ini": 19.574,
+     "fin": 19.857
+    },
+    {
+     "t": "atraviesan",
+     "ini": 20.02,
+     "fin": 20.454
+    },
+    {
+     "t": "la",
+     "ini": 20.465,
+     "fin": 20.541
+    },
+    {
+     "t": "pared",
+     "ini": 20.552,
+     "fin": 20.802
+    },
+    {
+     "t": "y",
+     "ini": 20.813,
+     "fin": 20.863
+    },
+    {
+     "t": "viajan",
+     "ini": 20.857,
+     "fin": 21.248
+    },
+    {
+     "t": "por",
+     "ini": 21.259,
+     "fin": 21.378
+    },
+    {
+     "t": "el",
+     "ini": 21.389,
+     "fin": 21.465
+    },
+    {
+     "t": "cuello.",
+     "ini": 21.476,
+     "fin": 21.922
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "texto": "Por eso el médico entra con una luz y una pinza, y la saca.",
+   "ini": 22.23,
+   "fin": 24.97,
+   "palabras": [
+    {
+     "t": "Por",
+     "ini": 22.23,
+     "fin": 22.327
+    },
+    {
+     "t": "eso",
+     "ini": 22.337,
+     "fin": 22.49
+    },
+    {
+     "t": "el",
+     "ini": 22.5,
+     "fin": 22.566
+    },
+    {
+     "t": "médico",
+     "ini": 22.577,
+     "fin": 22.903
+    },
+    {
+     "t": "entra",
+     "ini": 22.913,
+     "fin": 23.109
+    },
+    {
+     "t": "con",
+     "ini": 23.12,
+     "fin": 23.261
+    },
+    {
+     "t": "una",
+     "ini": 23.272,
+     "fin": 23.403
+    },
+    {
+     "t": "luz",
+     "ini": 23.413,
+     "fin": 23.642
+    },
+    {
+     "t": "y",
+     "ini": 23.653,
+     "fin": 23.703
+    },
+    {
+     "t": "una",
+     "ini": 23.696,
+     "fin": 23.827
+    },
+    {
+     "t": "pinza,",
+     "ini": 23.837,
+     "fin": 24.185
+    },
+    {
+     "t": "y",
+     "ini": 24.37,
+     "fin": 24.42
+    },
+    {
+     "t": "la",
+     "ini": 24.403,
+     "fin": 24.5
+    },
+    {
+     "t": "saca.",
+     "ini": 24.511,
+     "fin": 24.97
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "texto": "Si no puedes tragar ni agua, o te cuesta respirar, corre a urgencias.",
+   "ini": 25.27,
+   "fin": 28.74,
+   "palabras": [
+    {
+     "t": "Si",
+     "ini": 25.27,
+     "fin": 25.391
+    },
+    {
+     "t": "no",
+     "ini": 25.402,
+     "fin": 25.5
+    },
+    {
+     "t": "puedes",
+     "ini": 25.51,
+     "fin": 25.793
+    },
+    {
+     "t": "tragar",
+     "ini": 25.804,
+     "fin": 26.097
+    },
+    {
+     "t": "ni",
+     "ini": 26.108,
+     "fin": 26.217
+    },
+    {
+     "t": "agua,",
+     "ini": 26.228,
+     "fin": 26.5
+    },
+    {
+     "t": "o",
+     "ini": 26.73,
+     "fin": 26.78
+    },
+    {
+     "t": "te",
+     "ini": 26.771,
+     "fin": 26.858
+    },
+    {
+     "t": "cuesta",
+     "ini": 26.869,
+     "fin": 27.119
+    },
+    {
+     "t": "respirar,",
+     "ini": 27.13,
+     "fin": 27.57
+    },
+    {
+     "t": "corre",
+     "ini": 27.85,
+     "fin": 28.011
+    },
+    {
+     "t": "a",
+     "ini": 28.022,
+     "fin": 28.072
+    },
+    {
+     "t": "urgencias.",
+     "ini": 28.055,
+     "fin": 28.74
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "texto": "Así que suelta ese pan. ¿Y el pescado? Mastícalo despacio, porque si no...",
+   "ini": 29.04,
+   "fin": 33.04,
+   "palabras": [
+    {
+     "t": "Así",
+     "ini": 29.04,
+     "fin": 29.229
+    },
+    {
+     "t": "que",
+     "ini": 29.24,
+     "fin": 29.338
+    },
+    {
+     "t": "suelta",
+     "ini": 29.349,
+     "fin": 29.632
+    },
+    {
+     "t": "ese",
+     "ini": 29.642,
+     "fin": 29.827
+    },
+    {
+     "t": "pan.",
+     "ini": 29.838,
+     "fin": 30.13
+    },
+    {
+     "t": "¿Y",
+     "ini": 30.41,
+     "fin": 30.46
+    },
+    {
+     "t": "el",
+     "ini": 30.434,
+     "fin": 30.521
+    },
+    {
+     "t": "pescado?",
+     "ini": 30.532,
+     "fin": 31.01
+    },
+    {
+     "t": "Mastícalo",
+     "ini": 31.29,
+     "fin": 31.683
+    },
+    {
+     "t": "despacio,",
+     "ini": 31.694,
+     "fin": 32.227
+    },
+    {
+     "t": "porque",
+     "ini": 32.47,
+     "fin": 32.618
+    },
+    {
+     "t": "si",
+     "ini": 32.629,
+     "fin": 32.727
+    },
+    {
+     "t": "no...",
+     "ini": 32.737,
+     "fin": 33.02
+    }
+   ]
+  }
+ ]
+}

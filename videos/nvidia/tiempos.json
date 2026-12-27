@@ -1,0 +1,1076 @@
+{
+ "duracion": 55.74,
+ "lineas": [
+  {
+   "n": 1,
+   "texto": "Hoy eres el CEO de Nvidia. Y lo primero que haces es sentarte solo en un Denny's, mirando una mesa vacía.",
+   "ini": 0.03,
+   "fin": 5.21,
+   "palabras": [
+    {
+     "t": "Hoy",
+     "ini": 0.03,
+     "fin": 0.208
+    },
+    {
+     "t": "eres",
+     "ini": 0.219,
+     "fin": 0.437
+    },
+    {
+     "t": "el",
+     "ini": 0.448,
+     "fin": 0.589
+    },
+    {
+     "t": "CEO",
+     "ini": 0.6,
+     "fin": 0.785
+    },
+    {
+     "t": "de",
+     "ini": 0.795,
+     "fin": 0.904
+    },
+    {
+     "t": "Nvidia.",
+     "ini": 0.915,
+     "fin": 1.33
+    },
+    {
+     "t": "Y",
+     "ini": 1.61,
+     "fin": 1.66
+    },
+    {
+     "t": "lo",
+     "ini": 1.63,
+     "fin": 1.717
+    },
+    {
+     "t": "primero",
+     "ini": 1.728,
+     "fin": 2.043
+    },
+    {
+     "t": "que",
+     "ini": 2.054,
+     "fin": 2.173
+    },
+    {
+     "t": "haces",
+     "ini": 2.184,
+     "fin": 2.434
+    },
+    {
+     "t": "es",
+     "ini": 2.445,
+     "fin": 2.543
+    },
+    {
+     "t": "sentarte",
+     "ini": 2.554,
+     "fin": 2.978
+    },
+    {
+     "t": "solo",
+     "ini": 2.988,
+     "fin": 3.228
+    },
+    {
+     "t": "en",
+     "ini": 3.238,
+     "fin": 3.315
+    },
+    {
+     "t": "un",
+     "ini": 3.325,
+     "fin": 3.423
+    },
+    {
+     "t": "Denny's,",
+     "ini": 3.434,
+     "fin": 3.771
+    },
+    {
+     "t": "mirando",
+     "ini": 4.0,
+     "fin": 4.304
+    },
+    {
+     "t": "una",
+     "ini": 4.315,
+     "fin": 4.456
+    },
+    {
+     "t": "mesa",
+     "ini": 4.467,
+     "fin": 4.695
+    },
+    {
+     "t": "vacía.",
+     "ini": 4.706,
+     "fin": 5.206
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "texto": "Tu asistente te saca a rastras: la acción abrió en rojo.",
+   "ini": 5.51,
+   "fin": 8.36,
+   "palabras": [
+    {
+     "t": "Tu",
+     "ini": 5.51,
+     "fin": 5.563
+    },
+    {
+     "t": "asistente",
+     "ini": 5.574,
+     "fin": 6.085
+    },
+    {
+     "t": "te",
+     "ini": 6.096,
+     "fin": 6.194
+    },
+    {
+     "t": "saca",
+     "ini": 6.204,
+     "fin": 6.454
+    },
+    {
+     "t": "a",
+     "ini": 6.465,
+     "fin": 6.515
+    },
+    {
+     "t": "rastras:",
+     "ini": 6.509,
+     "fin": 6.976
+    },
+    {
+     "t": "la",
+     "ini": 7.2,
+     "fin": 7.27
+    },
+    {
+     "t": "acción",
+     "ini": 7.28,
+     "fin": 7.541
+    },
+    {
+     "t": "abrió",
+     "ini": 7.552,
+     "fin": 7.78
+    },
+    {
+     "t": "en",
+     "ini": 7.791,
+     "fin": 7.878
+    },
+    {
+     "t": "rojo.",
+     "ini": 7.889,
+     "fin": 8.346
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "texto": "Cada uno por ciento que cae Nvidia son treinta y cuatro mil millones de dólares menos. Y hoy ya va menos tres.",
+   "ini": 8.66,
+   "fin": 13.77,
+   "palabras": [
+    {
+     "t": "Cada",
+     "ini": 8.66,
+     "fin": 8.818
+    },
+    {
+     "t": "uno",
+     "ini": 8.828,
+     "fin": 8.992
+    },
+    {
+     "t": "por",
+     "ini": 9.002,
+     "fin": 9.155
+    },
+    {
+     "t": "ciento",
+     "ini": 9.165,
+     "fin": 9.481
+    },
+    {
+     "t": "que",
+     "ini": 9.492,
+     "fin": 9.6
+    },
+    {
+     "t": "cae",
+     "ini": 9.611,
+     "fin": 9.85
+    },
+    {
+     "t": "Nvidia",
+     "ini": 9.861,
+     "fin": 10.198
+    },
+    {
+     "t": "son",
+     "ini": 10.209,
+     "fin": 10.405
+    },
+    {
+     "t": "treinta",
+     "ini": 10.415,
+     "fin": 10.665
+    },
+    {
+     "t": "y",
+     "ini": 10.676,
+     "fin": 10.726
+    },
+    {
+     "t": "cuatro",
+     "ini": 10.731,
+     "fin": 11.024
+    },
+    {
+     "t": "mil",
+     "ini": 11.035,
+     "fin": 11.187
+    },
+    {
+     "t": "millones",
+     "ini": 11.198,
+     "fin": 11.535
+    },
+    {
+     "t": "de",
+     "ini": 11.546,
+     "fin": 11.611
+    },
+    {
+     "t": "dólares",
+     "ini": 11.622,
+     "fin": 11.97
+    },
+    {
+     "t": "menos.",
+     "ini": 11.981,
+     "fin": 12.38
+    },
+    {
+     "t": "Y",
+     "ini": 12.66,
+     "fin": 12.71
+    },
+    {
+     "t": "hoy",
+     "ini": 12.707,
+     "fin": 12.827
+    },
+    {
+     "t": "ya",
+     "ini": 12.838,
+     "fin": 12.946
+    },
+    {
+     "t": "va",
+     "ini": 12.957,
+     "fin": 13.044
+    },
+    {
+     "t": "menos",
+     "ini": 13.055,
+     "fin": 13.316
+    },
+    {
+     "t": "tres.",
+     "ini": 13.327,
+     "fin": 13.77
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "texto": "Vuelas a Taiwán: tus chips los fabrica otra empresa al otro lado del mundo. Y hay un retraso.",
+   "ini": 14.07,
+   "fin": 18.56,
+   "palabras": [
+    {
+     "t": "Vuelas",
+     "ini": 14.07,
+     "fin": 14.373
+    },
+    {
+     "t": "a",
+     "ini": 14.384,
+     "fin": 14.434
+    },
+    {
+     "t": "Taiwán:",
+     "ini": 14.438,
+     "fin": 14.84
+    },
+    {
+     "t": "tus",
+     "ini": 15.1,
+     "fin": 15.21
+    },
+    {
+     "t": "chips",
+     "ini": 15.221,
+     "fin": 15.449
+    },
+    {
+     "t": "los",
+     "ini": 15.46,
+     "fin": 15.601
+    },
+    {
+     "t": "fabrica",
+     "ini": 15.612,
+     "fin": 15.949
+    },
+    {
+     "t": "otra",
+     "ini": 15.96,
+     "fin": 16.134
+    },
+    {
+     "t": "empresa",
+     "ini": 16.145,
+     "fin": 16.471
+    },
+    {
+     "t": "al",
+     "ini": 16.482,
+     "fin": 16.547
+    },
+    {
+     "t": "otro",
+     "ini": 16.558,
+     "fin": 16.721
+    },
+    {
+     "t": "lado",
+     "ini": 16.732,
+     "fin": 16.906
+    },
+    {
+     "t": "del",
+     "ini": 16.917,
+     "fin": 17.036
+    },
+    {
+     "t": "mundo.",
+     "ini": 17.047,
+     "fin": 17.4
+    },
+    {
+     "t": "Y",
+     "ini": 17.68,
+     "fin": 17.73
+    },
+    {
+     "t": "hay",
+     "ini": 17.732,
+     "fin": 17.851
+    },
+    {
+     "t": "un",
+     "ini": 17.862,
+     "fin": 17.949
+    },
+    {
+     "t": "retraso.",
+     "ini": 17.96,
+     "fin": 18.547
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "texto": "Y ChatGPT y media inteligencia artificial del planeta funcionan con tus chips. Si se acaban, todo se frena.",
+   "ini": 18.86,
+   "fin": 24.32,
+   "palabras": [
+    {
+     "t": "Y",
+     "ini": 18.86,
+     "fin": 18.924
+    },
+    {
+     "t": "ChatGPT",
+     "ini": 18.935,
+     "fin": 19.543
+    },
+    {
+     "t": "y",
+     "ini": 19.554,
+     "fin": 19.609
+    },
+    {
+     "t": "media",
+     "ini": 19.62,
+     "fin": 19.848
+    },
+    {
+     "t": "inteligencia",
+     "ini": 19.859,
+     "fin": 20.402
+    },
+    {
+     "t": "artificial",
+     "ini": 20.413,
+     "fin": 20.891
+    },
+    {
+     "t": "del",
+     "ini": 20.902,
+     "fin": 21.033
+    },
+    {
+     "t": "planeta",
+     "ini": 21.043,
+     "fin": 21.38
+    },
+    {
+     "t": "funcionan",
+     "ini": 21.391,
+     "fin": 21.848
+    },
+    {
+     "t": "con",
+     "ini": 21.859,
+     "fin": 21.989
+    },
+    {
+     "t": "tus",
+     "ini": 22.0,
+     "fin": 22.141
+    },
+    {
+     "t": "chips.",
+     "ini": 22.152,
+     "fin": 22.49
+    },
+    {
+     "t": "Si",
+     "ini": 22.77,
+     "fin": 22.849
+    },
+    {
+     "t": "se",
+     "ini": 22.86,
+     "fin": 22.957
+    },
+    {
+     "t": "acaban,",
+     "ini": 22.968,
+     "fin": 23.349
+    },
+    {
+     "t": "todo",
+     "ini": 23.62,
+     "fin": 23.751
+    },
+    {
+     "t": "se",
+     "ini": 23.762,
+     "fin": 23.87
+    },
+    {
+     "t": "frena.",
+     "ini": 23.881,
+     "fin": 24.32
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "texto": "Subes a un escenario frente a miles de personas. Una palabra mal dicha, y la acción se hunde más.",
+   "ini": 24.62,
+   "fin": 29.33,
+   "palabras": [
+    {
+     "t": "Subes",
+     "ini": 24.62,
+     "fin": 24.936
+    },
+    {
+     "t": "a",
+     "ini": 24.946,
+     "fin": 24.996
+    },
+    {
+     "t": "un",
+     "ini": 24.99,
+     "fin": 25.099
+    },
+    {
+     "t": "escenario",
+     "ini": 25.11,
+     "fin": 25.577
+    },
+    {
+     "t": "frente",
+     "ini": 25.588,
+     "fin": 25.838
+    },
+    {
+     "t": "a",
+     "ini": 25.849,
+     "fin": 25.899
+    },
+    {
+     "t": "miles",
+     "ini": 25.881,
+     "fin": 26.109
+    },
+    {
+     "t": "de",
+     "ini": 26.12,
+     "fin": 26.196
+    },
+    {
+     "t": "personas.",
+     "ini": 26.207,
+     "fin": 26.74
+    },
+    {
+     "t": "Una",
+     "ini": 27.02,
+     "fin": 27.142
+    },
+    {
+     "t": "palabra",
+     "ini": 27.153,
+     "fin": 27.457
+    },
+    {
+     "t": "mal",
+     "ini": 27.468,
+     "fin": 27.609
+    },
+    {
+     "t": "dicha,",
+     "ini": 27.62,
+     "fin": 27.925
+    },
+    {
+     "t": "y",
+     "ini": 28.18,
+     "fin": 28.23
+    },
+    {
+     "t": "la",
+     "ini": 28.207,
+     "fin": 28.283
+    },
+    {
+     "t": "acción",
+     "ini": 28.294,
+     "fin": 28.588
+    },
+    {
+     "t": "se",
+     "ini": 28.599,
+     "fin": 28.707
+    },
+    {
+     "t": "hunde",
+     "ini": 28.718,
+     "fin": 28.903
+    },
+    {
+     "t": "más.",
+     "ini": 28.914,
+     "fin": 29.327
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "texto": "Afuera te esperan gamers furiosos: tus tarjetas de video cuestan lo mismo que una moto.",
+   "ini": 29.63,
+   "fin": 33.69,
+   "palabras": [
+    {
+     "t": "Afuera",
+     "ini": 29.63,
+     "fin": 29.907
+    },
+    {
+     "t": "te",
+     "ini": 29.918,
+     "fin": 29.994
+    },
+    {
+     "t": "esperan",
+     "ini": 30.005,
+     "fin": 30.309
+    },
+    {
+     "t": "gamers",
+     "ini": 30.32,
+     "fin": 30.624
+    },
+    {
+     "t": "furiosos:",
+     "ini": 30.635,
+     "fin": 31.15
+    },
+    {
+     "t": "tus",
+     "ini": 31.42,
+     "fin": 31.505
+    },
+    {
+     "t": "tarjetas",
+     "ini": 31.516,
+     "fin": 31.918
+    },
+    {
+     "t": "de",
+     "ini": 31.929,
+     "fin": 31.994
+    },
+    {
+     "t": "video",
+     "ini": 32.005,
+     "fin": 32.277
+    },
+    {
+     "t": "cuestan",
+     "ini": 32.288,
+     "fin": 32.592
+    },
+    {
+     "t": "lo",
+     "ini": 32.603,
+     "fin": 32.69
+    },
+    {
+     "t": "mismo",
+     "ini": 32.701,
+     "fin": 32.983
+    },
+    {
+     "t": "que",
+     "ini": 32.994,
+     "fin": 33.092
+    },
+    {
+     "t": "una",
+     "ini": 33.103,
+     "fin": 33.244
+    },
+    {
+     "t": "moto.",
+     "ini": 33.255,
+     "fin": 33.69
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "texto": "Y todavía nadie sabe qué hacías en ese Denny's.",
+   "ini": 33.99,
+   "fin": 36.12,
+   "palabras": [
+    {
+     "t": "Y",
+     "ini": 33.99,
+     "fin": 34.04
+    },
+    {
+     "t": "todavía",
+     "ini": 34.039,
+     "fin": 34.387
+    },
+    {
+     "t": "nadie",
+     "ini": 34.398,
+     "fin": 34.669
+    },
+    {
+     "t": "sabe",
+     "ini": 34.68,
+     "fin": 34.93
+    },
+    {
+     "t": "qué",
+     "ini": 34.941,
+     "fin": 35.028
+    },
+    {
+     "t": "hacías",
+     "ini": 35.039,
+     "fin": 35.354
+    },
+    {
+     "t": "en",
+     "ini": 35.365,
+     "fin": 35.463
+    },
+    {
+     "t": "ese",
+     "ini": 35.474,
+     "fin": 35.626
+    },
+    {
+     "t": "Denny's.",
+     "ini": 35.637,
+     "fin": 36.104
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "texto": "A medianoche, agotado, vuelves a esa misma mesa.",
+   "ini": 36.42,
+   "fin": 39.22,
+   "palabras": [
+    {
+     "t": "A",
+     "ini": 36.42,
+     "fin": 36.47
+    },
+    {
+     "t": "medianoche,",
+     "ini": 36.468,
+     "fin": 37.033
+    },
+    {
+     "t": "agotado,",
+     "ini": 37.24,
+     "fin": 37.707
+    },
+    {
+     "t": "vuelves",
+     "ini": 37.97,
+     "fin": 38.283
+    },
+    {
+     "t": "a",
+     "ini": 38.294,
+     "fin": 38.344
+    },
+    {
+     "t": "esa",
+     "ini": 38.348,
+     "fin": 38.522
+    },
+    {
+     "t": "misma",
+     "ini": 38.533,
+     "fin": 38.772
+    },
+    {
+     "t": "mesa.",
+     "ini": 38.783,
+     "fin": 39.218
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "texto": "Porque en esa mesa, en mil novecientos noventa y tres, nació Nvidia. Y el verdadero CEO, de adolescente, lavaba platos en un Denny's.",
+   "ini": 39.52,
+   "fin": 46.4,
+   "palabras": [
+    {
+     "t": "Porque",
+     "ini": 39.52,
+     "fin": 39.703
+    },
+    {
+     "t": "en",
+     "ini": 39.714,
+     "fin": 39.779
+    },
+    {
+     "t": "esa",
+     "ini": 39.79,
+     "fin": 39.953
+    },
+    {
+     "t": "mesa,",
+     "ini": 39.964,
+     "fin": 40.31
+    },
+    {
+     "t": "en",
+     "ini": 40.59,
+     "fin": 40.66
+    },
+    {
+     "t": "mil",
+     "ini": 40.671,
+     "fin": 40.79
+    },
+    {
+     "t": "novecientos",
+     "ini": 40.801,
+     "fin": 41.301
+    },
+    {
+     "t": "noventa",
+     "ini": 41.312,
+     "fin": 41.616
+    },
+    {
+     "t": "y",
+     "ini": 41.627,
+     "fin": 41.677
+    },
+    {
+     "t": "tres,",
+     "ini": 41.671,
+     "fin": 41.96
+    },
+    {
+     "t": "nació",
+     "ini": 42.18,
+     "fin": 42.432
+    },
+    {
+     "t": "Nvidia.",
+     "ini": 42.443,
+     "fin": 42.81
+    },
+    {
+     "t": "Y",
+     "ini": 43.09,
+     "fin": 43.14
+    },
+    {
+     "t": "el",
+     "ini": 43.121,
+     "fin": 43.208
+    },
+    {
+     "t": "verdadero",
+     "ini": 43.219,
+     "fin": 43.643
+    },
+    {
+     "t": "CEO,",
+     "ini": 43.654,
+     "fin": 43.948
+    },
+    {
+     "t": "de",
+     "ini": 44.2,
+     "fin": 44.25
+    },
+    {
+     "t": "adolescente,",
+     "ini": 44.252,
+     "fin": 44.839
+    },
+    {
+     "t": "lavaba",
+     "ini": 45.11,
+     "fin": 45.371
+    },
+    {
+     "t": "platos",
+     "ini": 45.382,
+     "fin": 45.73
+    },
+    {
+     "t": "en",
+     "ini": 45.741,
+     "fin": 45.828
+    },
+    {
+     "t": "un",
+     "ini": 45.839,
+     "fin": 45.926
+    },
+    {
+     "t": "Denny's.",
+     "ini": 45.937,
+     "fin": 46.371
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "texto": "Hasta hay una placa. El mes pasado, cuando él renunció, la placa desapareció. Once días después volvió... y la placa también.",
+   "ini": 46.7,
+   "fin": 53.3,
+   "palabras": [
+    {
+     "t": "Hasta",
+     "ini": 46.7,
+     "fin": 46.89
+    },
+    {
+     "t": "hay",
+     "ini": 46.901,
+     "fin": 47.01
+    },
+    {
+     "t": "una",
+     "ini": 47.021,
+     "fin": 47.162
+    },
+    {
+     "t": "placa.",
+     "ini": 47.173,
+     "fin": 47.54
+    },
+    {
+     "t": "El",
+     "ini": 47.82,
+     "fin": 47.876
+    },
+    {
+     "t": "mes",
+     "ini": 47.887,
+     "fin": 48.05
+    },
+    {
+     "t": "pasado,",
+     "ini": 48.061,
+     "fin": 48.506
+    },
+    {
+     "t": "cuando",
+     "ini": 48.79,
+     "fin": 48.944
+    },
+    {
+     "t": "él",
+     "ini": 48.955,
+     "fin": 49.02
+    },
+    {
+     "t": "renunció,",
+     "ini": 49.031,
+     "fin": 49.476
+    },
+    {
+     "t": "la",
+     "ini": 49.74,
+     "fin": 49.824
+    },
+    {
+     "t": "placa",
+     "ini": 49.835,
+     "fin": 50.085
+    },
+    {
+     "t": "desapareció.",
+     "ini": 50.096,
+     "fin": 50.72
+    },
+    {
+     "t": "Once",
+     "ini": 51.0,
+     "fin": 51.193
+    },
+    {
+     "t": "días",
+     "ini": 51.203,
+     "fin": 51.41
+    },
+    {
+     "t": "después",
+     "ini": 51.421,
+     "fin": 51.769
+    },
+    {
+     "t": "volvió...",
+     "ini": 51.78,
+     "fin": 52.138
+    },
+    {
+     "t": "y",
+     "ini": 52.39,
+     "fin": 52.44
+    },
+    {
+     "t": "la",
+     "ini": 52.421,
+     "fin": 52.519
+    },
+    {
+     "t": "placa",
+     "ini": 52.53,
+     "fin": 52.769
+    },
+    {
+     "t": "también.",
+     "ini": 52.78,
+     "fin": 53.3
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "texto": "Así que si algún día eres el CEO de Nvidia...",
+   "ini": 53.6,
+   "fin": 55.7,
+   "palabras": [
+    {
+     "t": "Así",
+     "ini": 53.6,
+     "fin": 53.794
+    },
+    {
+     "t": "que",
+     "ini": 53.805,
+     "fin": 53.914
+    },
+    {
+     "t": "si",
+     "ini": 53.925,
+     "fin": 54.044
+    },
+    {
+     "t": "algún",
+     "ini": 54.055,
+     "fin": 54.283
+    },
+    {
+     "t": "día",
+     "ini": 54.294,
+     "fin": 54.501
+    },
+    {
+     "t": "eres",
+     "ini": 54.512,
+     "fin": 54.74
+    },
+    {
+     "t": "el",
+     "ini": 54.751,
+     "fin": 54.881
+    },
+    {
+     "t": "CEO",
+     "ini": 54.892,
+     "fin": 55.077
+    },
+    {
+     "t": "de",
+     "ini": 55.088,
+     "fin": 55.186
+    },
+    {
+     "t": "Nvidia...",
+     "ini": 55.196,
+     "fin": 55.686
+    }
+   ]
+  }
+ ]
+}
