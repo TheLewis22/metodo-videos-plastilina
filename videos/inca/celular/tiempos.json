@@ -1,0 +1,927 @@
+{
+ "duracion": 47.83,
+ "lineas": [
+  {
+   "n": 1,
+   "texto": "¿Y si llevaras un celular a Machu Picchu en tiempos de los incas?",
+   "ini": 0.03,
+   "fin": 2.61,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "ini": 0.03,
+     "fin": 0.083
+    },
+    {
+     "t": "si",
+     "ini": 0.094,
+     "fin": 0.213
+    },
+    {
+     "t": "llevaras",
+     "ini": 0.224,
+     "fin": 0.561
+    },
+    {
+     "t": "un",
+     "ini": 0.572,
+     "fin": 0.681
+    },
+    {
+     "t": "celular",
+     "ini": 0.692,
+     "fin": 0.985
+    },
+    {
+     "t": "a",
+     "ini": 0.996,
+     "fin": 1.046
+    },
+    {
+     "t": "Machu",
+     "ini": 1.04,
+     "fin": 1.322
+    },
+    {
+     "t": "Picchu",
+     "ini": 1.333,
+     "fin": 1.583
+    },
+    {
+     "t": "en",
+     "ini": 1.594,
+     "fin": 1.681
+    },
+    {
+     "t": "tiempos",
+     "ini": 1.692,
+     "fin": 1.985
+    },
+    {
+     "t": "de",
+     "ini": 1.996,
+     "fin": 2.061
+    },
+    {
+     "t": "los",
+     "ini": 2.072,
+     "fin": 2.213
+    },
+    {
+     "t": "incas?",
+     "ini": 2.224,
+     "fin": 2.61
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "texto": "Día uno: no hay señal. Ni antenas, ni internet, ni GPS. Los satélites llegarán en quinientos años.",
+   "ini": 2.91,
+   "fin": 8.86,
+   "palabras": [
+    {
+     "t": "Día",
+     "ini": 2.91,
+     "fin": 3.121
+    },
+    {
+     "t": "uno:",
+     "ini": 3.132,
+     "fin": 3.371
+    },
+    {
+     "t": "no",
+     "ini": 3.567,
+     "fin": 3.654
+    },
+    {
+     "t": "hay",
+     "ini": 3.665,
+     "fin": 3.762
+    },
+    {
+     "t": "señal.",
+     "ini": 3.773,
+     "fin": 4.17
+    },
+    {
+     "t": "Ni",
+     "ini": 4.45,
+     "fin": 4.533
+    },
+    {
+     "t": "antenas,",
+     "ini": 4.544,
+     "fin": 4.99
+    },
+    {
+     "t": "ni",
+     "ini": 5.24,
+     "fin": 5.327
+    },
+    {
+     "t": "internet,",
+     "ini": 5.338,
+     "fin": 5.79
+    },
+    {
+     "t": "ni",
+     "ini": 6.0,
+     "fin": 6.077
+    },
+    {
+     "t": "GPS.",
+     "ini": 6.088,
+     "fin": 6.67
+    },
+    {
+     "t": "Los",
+     "ini": 6.95,
+     "fin": 7.035
+    },
+    {
+     "t": "satélites",
+     "ini": 7.046,
+     "fin": 7.491
+    },
+    {
+     "t": "llegarán",
+     "ini": 7.502,
+     "fin": 7.839
+    },
+    {
+     "t": "en",
+     "ini": 7.85,
+     "fin": 7.948
+    },
+    {
+     "t": "quinientos",
+     "ini": 7.959,
+     "fin": 8.383
+    },
+    {
+     "t": "años.",
+     "ini": 8.393,
+     "fin": 8.839
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "texto": "Esa noche, los guardias suben con antorchas. Tú prendes la linterna, y para un pueblo que adora al Sol, tienes un sol en la mano. Se arrodillan.",
+   "ini": 9.16,
+   "fin": 16.29,
+   "palabras": [
+    {
+     "t": "Esa",
+     "ini": 9.16,
+     "fin": 9.322
+    },
+    {
+     "t": "noche,",
+     "ini": 9.333,
+     "fin": 9.68
+    },
+    {
+     "t": "los",
+     "ini": 9.92,
+     "fin": 10.039
+    },
+    {
+     "t": "guardias",
+     "ini": 10.05,
+     "fin": 10.376
+    },
+    {
+     "t": "suben",
+     "ini": 10.387,
+     "fin": 10.648
+    },
+    {
+     "t": "con",
+     "ini": 10.659,
+     "fin": 10.778
+    },
+    {
+     "t": "antorchas.",
+     "ini": 10.789,
+     "fin": 11.33
+    },
+    {
+     "t": "Tú",
+     "ini": 11.61,
+     "fin": 11.66
+    },
+    {
+     "t": "prendes",
+     "ini": 11.659,
+     "fin": 11.974
+    },
+    {
+     "t": "la",
+     "ini": 11.985,
+     "fin": 12.05
+    },
+    {
+     "t": "linterna,",
+     "ini": 12.061,
+     "fin": 12.528
+    },
+    {
+     "t": "y",
+     "ini": 12.78,
+     "fin": 12.83
+    },
+    {
+     "t": "para",
+     "ini": 12.811,
+     "fin": 12.974
+    },
+    {
+     "t": "un",
+     "ini": 12.985,
+     "fin": 13.093
+    },
+    {
+     "t": "pueblo",
+     "ini": 13.104,
+     "fin": 13.354
+    },
+    {
+     "t": "que",
+     "ini": 13.365,
+     "fin": 13.452
+    },
+    {
+     "t": "adora",
+     "ini": 13.463,
+     "fin": 13.648
+    },
+    {
+     "t": "al",
+     "ini": 13.659,
+     "fin": 13.757
+    },
+    {
+     "t": "Sol,",
+     "ini": 13.767,
+     "fin": 14.028
+    },
+    {
+     "t": "tienes",
+     "ini": 14.3,
+     "fin": 14.517
+    },
+    {
+     "t": "un",
+     "ini": 14.528,
+     "fin": 14.659
+    },
+    {
+     "t": "sol",
+     "ini": 14.67,
+     "fin": 14.833
+    },
+    {
+     "t": "en",
+     "ini": 14.843,
+     "fin": 14.909
+    },
+    {
+     "t": "la",
+     "ini": 14.92,
+     "fin": 14.996
+    },
+    {
+     "t": "mano.",
+     "ini": 15.007,
+     "fin": 15.31
+    },
+    {
+     "t": "Se",
+     "ini": 15.59,
+     "fin": 15.689
+    },
+    {
+     "t": "arrodillan.",
+     "ini": 15.7,
+     "fin": 16.265
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "texto": "Día dos: batería al uno por ciento. Por suerte trajiste un cargador solar, y el sol de los Andes lo llena en tres horas.",
+   "ini": 16.59,
+   "fin": 22.5,
+   "palabras": [
+    {
+     "t": "Día",
+     "ini": 16.59,
+     "fin": 16.801
+    },
+    {
+     "t": "dos:",
+     "ini": 16.812,
+     "fin": 17.073
+    },
+    {
+     "t": "batería",
+     "ini": 17.28,
+     "fin": 17.627
+    },
+    {
+     "t": "al",
+     "ini": 17.638,
+     "fin": 17.714
+    },
+    {
+     "t": "uno",
+     "ini": 17.725,
+     "fin": 17.877
+    },
+    {
+     "t": "por",
+     "ini": 17.888,
+     "fin": 18.04
+    },
+    {
+     "t": "ciento.",
+     "ini": 18.051,
+     "fin": 18.42
+    },
+    {
+     "t": "Por",
+     "ini": 18.7,
+     "fin": 18.778
+    },
+    {
+     "t": "suerte",
+     "ini": 18.789,
+     "fin": 19.061
+    },
+    {
+     "t": "trajiste",
+     "ini": 19.072,
+     "fin": 19.452
+    },
+    {
+     "t": "un",
+     "ini": 19.463,
+     "fin": 19.539
+    },
+    {
+     "t": "cargador",
+     "ini": 19.55,
+     "fin": 19.92
+    },
+    {
+     "t": "solar,",
+     "ini": 19.931,
+     "fin": 20.224
+    },
+    {
+     "t": "y",
+     "ini": 20.48,
+     "fin": 20.53
+    },
+    {
+     "t": "el",
+     "ini": 20.518,
+     "fin": 20.626
+    },
+    {
+     "t": "sol",
+     "ini": 20.637,
+     "fin": 20.8
+    },
+    {
+     "t": "de",
+     "ini": 20.811,
+     "fin": 20.876
+    },
+    {
+     "t": "los",
+     "ini": 20.887,
+     "fin": 21.05
+    },
+    {
+     "t": "Andes",
+     "ini": 21.061,
+     "fin": 21.333
+    },
+    {
+     "t": "lo",
+     "ini": 21.344,
+     "fin": 21.452
+    },
+    {
+     "t": "llena",
+     "ini": 21.463,
+     "fin": 21.681
+    },
+    {
+     "t": "en",
+     "ini": 21.692,
+     "fin": 21.789
+    },
+    {
+     "t": "tres",
+     "ini": 21.8,
+     "fin": 22.018
+    },
+    {
+     "t": "horas.",
+     "ini": 22.028,
+     "fin": 22.5
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "texto": "Semana uno: los contadores del Inca anotan todo con nudos en cuerdas, los quipus. Tú sacas la calculadora y sumas un almacén entero en segundos.",
+   "ini": 22.8,
+   "fin": 29.86,
+   "palabras": [
+    {
+     "t": "Semana",
+     "ini": 22.8,
+     "fin": 23.115
+    },
+    {
+     "t": "uno:",
+     "ini": 23.126,
+     "fin": 23.376
+    },
+    {
+     "t": "los",
+     "ini": 23.62,
+     "fin": 23.745
+    },
+    {
+     "t": "contadores",
+     "ini": 23.756,
+     "fin": 24.191
+    },
+    {
+     "t": "del",
+     "ini": 24.202,
+     "fin": 24.321
+    },
+    {
+     "t": "Inca",
+     "ini": 24.332,
+     "fin": 24.528
+    },
+    {
+     "t": "anotan",
+     "ini": 24.539,
+     "fin": 24.865
+    },
+    {
+     "t": "todo",
+     "ini": 24.876,
+     "fin": 25.071
+    },
+    {
+     "t": "con",
+     "ini": 25.082,
+     "fin": 25.223
+    },
+    {
+     "t": "nudos",
+     "ini": 25.234,
+     "fin": 25.484
+    },
+    {
+     "t": "en",
+     "ini": 25.495,
+     "fin": 25.593
+    },
+    {
+     "t": "cuerdas,",
+     "ini": 25.604,
+     "fin": 26.006
+    },
+    {
+     "t": "los",
+     "ini": 26.22,
+     "fin": 26.343
+    },
+    {
+     "t": "quipus.",
+     "ini": 26.354,
+     "fin": 26.71
+    },
+    {
+     "t": "Tú",
+     "ini": 26.99,
+     "fin": 27.04
+    },
+    {
+     "t": "sacas",
+     "ini": 27.038,
+     "fin": 27.353
+    },
+    {
+     "t": "la",
+     "ini": 27.364,
+     "fin": 27.451
+    },
+    {
+     "t": "calculadora",
+     "ini": 27.462,
+     "fin": 27.973
+    },
+    {
+     "t": "y",
+     "ini": 27.983,
+     "fin": 28.038
+    },
+    {
+     "t": "sumas",
+     "ini": 28.049,
+     "fin": 28.353
+    },
+    {
+     "t": "un",
+     "ini": 28.364,
+     "fin": 28.451
+    },
+    {
+     "t": "almacén",
+     "ini": 28.462,
+     "fin": 28.82
+    },
+    {
+     "t": "entero",
+     "ini": 28.831,
+     "fin": 29.146
+    },
+    {
+     "t": "en",
+     "ini": 29.157,
+     "fin": 29.233
+    },
+    {
+     "t": "segundos.",
+     "ini": 29.244,
+     "fin": 29.842
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "texto": "Mes uno: un sacerdote celoso dice que tu aparato roba almas. Le tomas una selfie con filtro de llama, y se ríe todo el templo.",
+   "ini": 30.16,
+   "fin": 36.5,
+   "palabras": [
+    {
+     "t": "Mes",
+     "ini": 30.16,
+     "fin": 30.318
+    },
+    {
+     "t": "uno:",
+     "ini": 30.328,
+     "fin": 30.535
+    },
+    {
+     "t": "un",
+     "ini": 30.78,
+     "fin": 30.861
+    },
+    {
+     "t": "sacerdote",
+     "ini": 30.872,
+     "fin": 31.339
+    },
+    {
+     "t": "celoso",
+     "ini": 31.35,
+     "fin": 31.687
+    },
+    {
+     "t": "dice",
+     "ini": 31.698,
+     "fin": 31.926
+    },
+    {
+     "t": "que",
+     "ini": 31.937,
+     "fin": 32.035
+    },
+    {
+     "t": "tu",
+     "ini": 32.046,
+     "fin": 32.133
+    },
+    {
+     "t": "aparato",
+     "ini": 32.144,
+     "fin": 32.502
+    },
+    {
+     "t": "roba",
+     "ini": 32.513,
+     "fin": 32.752
+    },
+    {
+     "t": "almas.",
+     "ini": 32.763,
+     "fin": 33.15
+    },
+    {
+     "t": "Le",
+     "ini": 33.43,
+     "fin": 33.507
+    },
+    {
+     "t": "tomas",
+     "ini": 33.518,
+     "fin": 33.79
+    },
+    {
+     "t": "una",
+     "ini": 33.801,
+     "fin": 33.931
+    },
+    {
+     "t": "selfie",
+     "ini": 33.942,
+     "fin": 34.236
+    },
+    {
+     "t": "con",
+     "ini": 34.246,
+     "fin": 34.431
+    },
+    {
+     "t": "filtro",
+     "ini": 34.442,
+     "fin": 34.703
+    },
+    {
+     "t": "de",
+     "ini": 34.714,
+     "fin": 34.79
+    },
+    {
+     "t": "llama,",
+     "ini": 34.801,
+     "fin": 35.094
+    },
+    {
+     "t": "y",
+     "ini": 35.33,
+     "fin": 35.38
+    },
+    {
+     "t": "se",
+     "ini": 35.355,
+     "fin": 35.475
+    },
+    {
+     "t": "ríe",
+     "ini": 35.486,
+     "fin": 35.736
+    },
+    {
+     "t": "todo",
+     "ini": 35.746,
+     "fin": 35.942
+    },
+    {
+     "t": "el",
+     "ini": 35.953,
+     "fin": 36.007
+    },
+    {
+     "t": "templo.",
+     "ini": 36.018,
+     "fin": 36.496
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "texto": "Mes seis: le muestras al Inca un video de caballos y barcos españoles. Ahora sabe lo que viene.",
+   "ini": 36.8,
+   "fin": 41.43,
+   "palabras": [
+    {
+     "t": "Mes",
+     "ini": 36.8,
+     "fin": 36.958
+    },
+    {
+     "t": "seis:",
+     "ini": 36.968,
+     "fin": 37.294
+    },
+    {
+     "t": "le",
+     "ini": 37.53,
+     "fin": 37.599
+    },
+    {
+     "t": "muestras",
+     "ini": 37.61,
+     "fin": 37.958
+    },
+    {
+     "t": "al",
+     "ini": 37.968,
+     "fin": 38.055
+    },
+    {
+     "t": "Inca",
+     "ini": 38.066,
+     "fin": 38.251
+    },
+    {
+     "t": "un",
+     "ini": 38.262,
+     "fin": 38.36
+    },
+    {
+     "t": "video",
+     "ini": 38.371,
+     "fin": 38.599
+    },
+    {
+     "t": "de",
+     "ini": 38.61,
+     "fin": 38.686
+    },
+    {
+     "t": "caballos",
+     "ini": 38.697,
+     "fin": 39.121
+    },
+    {
+     "t": "y",
+     "ini": 39.131,
+     "fin": 39.181
+    },
+    {
+     "t": "barcos",
+     "ini": 39.175,
+     "fin": 39.468
+    },
+    {
+     "t": "españoles.",
+     "ini": 39.479,
+     "fin": 40.06
+    },
+    {
+     "t": "Ahora",
+     "ini": 40.34,
+     "fin": 40.555
+    },
+    {
+     "t": "sabe",
+     "ini": 40.566,
+     "fin": 40.794
+    },
+    {
+     "t": "lo",
+     "ini": 40.805,
+     "fin": 40.892
+    },
+    {
+     "t": "que",
+     "ini": 40.903,
+     "fin": 41.001
+    },
+    {
+     "t": "viene.",
+     "ini": 41.012,
+     "fin": 41.43
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "texto": "Año uno: cuando Pizarro llega, el Inca ya lo está esperando... grabando con tu celular.",
+   "ini": 41.73,
+   "fin": 46.02,
+   "palabras": [
+    {
+     "t": "Año",
+     "ini": 41.73,
+     "fin": 41.909
+    },
+    {
+     "t": "uno:",
+     "ini": 41.92,
+     "fin": 42.17
+    },
+    {
+     "t": "cuando",
+     "ini": 42.43,
+     "fin": 42.594
+    },
+    {
+     "t": "Pizarro",
+     "ini": 42.605,
+     "fin": 42.964
+    },
+    {
+     "t": "llega,",
+     "ini": 42.975,
+     "fin": 43.279
+    },
+    {
+     "t": "el",
+     "ini": 43.51,
+     "fin": 43.594
+    },
+    {
+     "t": "Inca",
+     "ini": 43.605,
+     "fin": 43.811
+    },
+    {
+     "t": "ya",
+     "ini": 43.822,
+     "fin": 43.931
+    },
+    {
+     "t": "lo",
+     "ini": 43.942,
+     "fin": 44.018
+    },
+    {
+     "t": "está",
+     "ini": 44.029,
+     "fin": 44.192
+    },
+    {
+     "t": "esperando...",
+     "ini": 44.203,
+     "fin": 44.681
+    },
+    {
+     "t": "grabando",
+     "ini": 44.87,
+     "fin": 45.214
+    },
+    {
+     "t": "con",
+     "ini": 45.225,
+     "fin": 45.388
+    },
+    {
+     "t": "tu",
+     "ini": 45.398,
+     "fin": 45.496
+    },
+    {
+     "t": "celular.",
+     "ini": 45.507,
+     "fin": 46.018
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "texto": "Y todo empezó con una pregunta:",
+   "ini": 46.32,
+   "fin": 47.79,
+   "palabras": [
+    {
+     "t": "Y",
+     "ini": 46.32,
+     "fin": 46.373
+    },
+    {
+     "t": "todo",
+     "ini": 46.384,
+     "fin": 46.59
+    },
+    {
+     "t": "empezó",
+     "ini": 46.601,
+     "fin": 46.916
+    },
+    {
+     "t": "con",
+     "ini": 46.927,
+     "fin": 47.069
+    },
+    {
+     "t": "una",
+     "ini": 47.079,
+     "fin": 47.221
+    },
+    {
+     "t": "pregunta:",
+     "ini": 47.232,
+     "fin": 47.764
+    }
+   ]
+  }
+ ]
+}

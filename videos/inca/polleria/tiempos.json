@@ -1,0 +1,992 @@
+{
+ "duracion": 48.73,
+ "lineas": [
+  {
+   "n": 1,
+   "texto": "¿Y si abrieras una pollería en el Imperio Inca?",
+   "ini": 0.03,
+   "fin": 1.99,
+   "palabras": [
+    {
+     "t": "¿Y",
+     "ini": 0.03,
+     "fin": 0.08
+    },
+    {
+     "t": "si",
+     "ini": 0.089,
+     "fin": 0.208
+    },
+    {
+     "t": "abrieras",
+     "ini": 0.219,
+     "fin": 0.567
+    },
+    {
+     "t": "una",
+     "ini": 0.578,
+     "fin": 0.719
+    },
+    {
+     "t": "pollería",
+     "ini": 0.73,
+     "fin": 1.1
+    },
+    {
+     "t": "en",
+     "ini": 1.111,
+     "fin": 1.176
+    },
+    {
+     "t": "el",
+     "ini": 1.187,
+     "fin": 1.263
+    },
+    {
+     "t": "Imperio",
+     "ini": 1.274,
+     "fin": 1.6
+    },
+    {
+     "t": "Inca?",
+     "ini": 1.611,
+     "fin": 1.98
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "texto": "Día uno: no hay ni una gallina. Llegan recién con los españoles. Así que asas cuy, que los incas sí comían.",
+   "ini": 2.29,
+   "fin": 7.95,
+   "palabras": [
+    {
+     "t": "Día",
+     "ini": 2.29,
+     "fin": 2.502
+    },
+    {
+     "t": "uno:",
+     "ini": 2.513,
+     "fin": 2.763
+    },
+    {
+     "t": "no",
+     "ini": 2.95,
+     "fin": 3.056
+    },
+    {
+     "t": "hay",
+     "ini": 3.067,
+     "fin": 3.165
+    },
+    {
+     "t": "ni",
+     "ini": 3.176,
+     "fin": 3.274
+    },
+    {
+     "t": "una",
+     "ini": 3.285,
+     "fin": 3.404
+    },
+    {
+     "t": "gallina.",
+     "ini": 3.415,
+     "fin": 3.82
+    },
+    {
+     "t": "Llegan",
+     "ini": 4.1,
+     "fin": 4.354
+    },
+    {
+     "t": "recién",
+     "ini": 4.365,
+     "fin": 4.669
+    },
+    {
+     "t": "con",
+     "ini": 4.68,
+     "fin": 4.789
+    },
+    {
+     "t": "los",
+     "ini": 4.8,
+     "fin": 4.919
+    },
+    {
+     "t": "españoles.",
+     "ini": 4.93,
+     "fin": 5.52
+    },
+    {
+     "t": "Así",
+     "ini": 5.8,
+     "fin": 5.968
+    },
+    {
+     "t": "que",
+     "ini": 5.979,
+     "fin": 6.077
+    },
+    {
+     "t": "asas",
+     "ini": 6.088,
+     "fin": 6.305
+    },
+    {
+     "t": "cuy,",
+     "ini": 6.316,
+     "fin": 6.57
+    },
+    {
+     "t": "que",
+     "ini": 6.85,
+     "fin": 6.9
+    },
+    {
+     "t": "los",
+     "ini": 6.882,
+     "fin": 7.034
+    },
+    {
+     "t": "incas",
+     "ini": 7.045,
+     "fin": 7.284
+    },
+    {
+     "t": "sí",
+     "ini": 7.295,
+     "fin": 7.393
+    },
+    {
+     "t": "comían.",
+     "ini": 7.404,
+     "fin": 7.95
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "texto": "Día tres: tu ayudante quiere hervirlo en olla de barro. Tú lo pones a la brasa, con carbón y ají, y se le hace agua la boca.",
+   "ini": 8.25,
+   "fin": 14.43,
+   "palabras": [
+    {
+     "t": "Día",
+     "ini": 8.25,
+     "fin": 8.461
+    },
+    {
+     "t": "tres:",
+     "ini": 8.472,
+     "fin": 8.798
+    },
+    {
+     "t": "tu",
+     "ini": 9.05,
+     "fin": 9.1
+    },
+    {
+     "t": "ayudante",
+     "ini": 9.081,
+     "fin": 9.494
+    },
+    {
+     "t": "quiere",
+     "ini": 9.505,
+     "fin": 9.7
+    },
+    {
+     "t": "hervirlo",
+     "ini": 9.711,
+     "fin": 10.037
+    },
+    {
+     "t": "en",
+     "ini": 10.048,
+     "fin": 10.124
+    },
+    {
+     "t": "olla",
+     "ini": 10.135,
+     "fin": 10.298
+    },
+    {
+     "t": "de",
+     "ini": 10.309,
+     "fin": 10.374
+    },
+    {
+     "t": "barro.",
+     "ini": 10.385,
+     "fin": 10.73
+    },
+    {
+     "t": "Tú",
+     "ini": 11.01,
+     "fin": 11.06
+    },
+    {
+     "t": "lo",
+     "ini": 11.052,
+     "fin": 11.15
+    },
+    {
+     "t": "pones",
+     "ini": 11.161,
+     "fin": 11.433
+    },
+    {
+     "t": "a",
+     "ini": 11.443,
+     "fin": 11.493
+    },
+    {
+     "t": "la",
+     "ini": 11.487,
+     "fin": 11.563
+    },
+    {
+     "t": "brasa,",
+     "ini": 11.574,
+     "fin": 11.965
+    },
+    {
+     "t": "con",
+     "ini": 12.23,
+     "fin": 12.324
+    },
+    {
+     "t": "carbón",
+     "ini": 12.335,
+     "fin": 12.65
+    },
+    {
+     "t": "y",
+     "ini": 12.661,
+     "fin": 12.711
+    },
+    {
+     "t": "ají,",
+     "ini": 12.704,
+     "fin": 12.976
+    },
+    {
+     "t": "y",
+     "ini": 13.29,
+     "fin": 13.34
+    },
+    {
+     "t": "se",
+     "ini": 13.324,
+     "fin": 13.433
+    },
+    {
+     "t": "le",
+     "ini": 13.443,
+     "fin": 13.541
+    },
+    {
+     "t": "hace",
+     "ini": 13.552,
+     "fin": 13.737
+    },
+    {
+     "t": "agua",
+     "ini": 13.748,
+     "fin": 13.9
+    },
+    {
+     "t": "la",
+     "ini": 13.911,
+     "fin": 13.987
+    },
+    {
+     "t": "boca.",
+     "ini": 13.998,
+     "fin": 14.422
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "texto": "Semana uno: de las miles de papas andinas eliges la amarilla, la bañas en ají con huacatay, y el curaca pide tres platos.",
+   "ini": 14.73,
+   "fin": 20.88,
+   "palabras": [
+    {
+     "t": "Semana",
+     "ini": 14.73,
+     "fin": 15.045
+    },
+    {
+     "t": "uno:",
+     "ini": 15.056,
+     "fin": 15.295
+    },
+    {
+     "t": "de",
+     "ini": 15.5,
+     "fin": 15.55
+    },
+    {
+     "t": "las",
+     "ini": 15.556,
+     "fin": 15.697
+    },
+    {
+     "t": "miles",
+     "ini": 15.708,
+     "fin": 15.925
+    },
+    {
+     "t": "de",
+     "ini": 15.936,
+     "fin": 16.012
+    },
+    {
+     "t": "papas",
+     "ini": 16.023,
+     "fin": 16.295
+    },
+    {
+     "t": "andinas",
+     "ini": 16.306,
+     "fin": 16.686
+    },
+    {
+     "t": "eliges",
+     "ini": 16.697,
+     "fin": 17.023
+    },
+    {
+     "t": "la",
+     "ini": 17.034,
+     "fin": 17.11
+    },
+    {
+     "t": "amarilla,",
+     "ini": 17.121,
+     "fin": 17.534
+    },
+    {
+     "t": "la",
+     "ini": 17.82,
+     "fin": 17.893
+    },
+    {
+     "t": "bañas",
+     "ini": 17.903,
+     "fin": 18.175
+    },
+    {
+     "t": "en",
+     "ini": 18.186,
+     "fin": 18.262
+    },
+    {
+     "t": "ají",
+     "ini": 18.273,
+     "fin": 18.447
+    },
+    {
+     "t": "con",
+     "ini": 18.458,
+     "fin": 18.621
+    },
+    {
+     "t": "huacatay,",
+     "ini": 18.632,
+     "fin": 19.056
+    },
+    {
+     "t": "y",
+     "ini": 19.35,
+     "fin": 19.4
+    },
+    {
+     "t": "el",
+     "ini": 19.379,
+     "fin": 19.477
+    },
+    {
+     "t": "curaca",
+     "ini": 19.488,
+     "fin": 19.857
+    },
+    {
+     "t": "pide",
+     "ini": 19.868,
+     "fin": 20.096
+    },
+    {
+     "t": "tres",
+     "ini": 20.107,
+     "fin": 20.325
+    },
+    {
+     "t": "platos.",
+     "ini": 20.335,
+     "fin": 20.868
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "texto": "Mes uno: la fila llega hasta la plaza, pero nadie te paga. Los incas no usan monedas, así que cobras en lana de alpaca y maíz.",
+   "ini": 21.18,
+   "fin": 27.33,
+   "palabras": [
+    {
+     "t": "Mes",
+     "ini": 21.18,
+     "fin": 21.37
+    },
+    {
+     "t": "uno:",
+     "ini": 21.381,
+     "fin": 21.598
+    },
+    {
+     "t": "la",
+     "ini": 21.84,
+     "fin": 21.914
+    },
+    {
+     "t": "fila",
+     "ini": 21.925,
+     "fin": 22.131
+    },
+    {
+     "t": "llega",
+     "ini": 22.142,
+     "fin": 22.359
+    },
+    {
+     "t": "hasta",
+     "ini": 22.37,
+     "fin": 22.522
+    },
+    {
+     "t": "la",
+     "ini": 22.533,
+     "fin": 22.62
+    },
+    {
+     "t": "plaza,",
+     "ini": 22.631,
+     "fin": 22.979
+    },
+    {
+     "t": "pero",
+     "ini": 23.23,
+     "fin": 23.338
+    },
+    {
+     "t": "nadie",
+     "ini": 23.348,
+     "fin": 23.566
+    },
+    {
+     "t": "te",
+     "ini": 23.577,
+     "fin": 23.675
+    },
+    {
+     "t": "paga.",
+     "ini": 23.685,
+     "fin": 24.0
+    },
+    {
+     "t": "Los",
+     "ini": 24.28,
+     "fin": 24.409
+    },
+    {
+     "t": "incas",
+     "ini": 24.42,
+     "fin": 24.68
+    },
+    {
+     "t": "no",
+     "ini": 24.691,
+     "fin": 24.789
+    },
+    {
+     "t": "usan",
+     "ini": 24.8,
+     "fin": 25.017
+    },
+    {
+     "t": "monedas,",
+     "ini": 25.028,
+     "fin": 25.44
+    },
+    {
+     "t": "así",
+     "ini": 25.7,
+     "fin": 25.833
+    },
+    {
+     "t": "que",
+     "ini": 25.843,
+     "fin": 25.952
+    },
+    {
+     "t": "cobras",
+     "ini": 25.963,
+     "fin": 26.246
+    },
+    {
+     "t": "en",
+     "ini": 26.256,
+     "fin": 26.333
+    },
+    {
+     "t": "lana",
+     "ini": 26.343,
+     "fin": 26.528
+    },
+    {
+     "t": "de",
+     "ini": 26.539,
+     "fin": 26.604
+    },
+    {
+     "t": "alpaca",
+     "ini": 26.615,
+     "fin": 26.919
+    },
+    {
+     "t": "y",
+     "ini": 26.93,
+     "fin": 26.98
+    },
+    {
+     "t": "maíz.",
+     "ini": 26.974,
+     "fin": 27.33
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "texto": "Mes tres: el cocinero del palacio, celoso, te copia la receta... y le sale crudo.",
+   "ini": 27.63,
+   "fin": 32.37,
+   "palabras": [
+    {
+     "t": "Mes",
+     "ini": 27.63,
+     "fin": 27.819
+    },
+    {
+     "t": "tres:",
+     "ini": 27.83,
+     "fin": 28.145
+    },
+    {
+     "t": "el",
+     "ini": 28.4,
+     "fin": 28.471
+    },
+    {
+     "t": "cocinero",
+     "ini": 28.482,
+     "fin": 28.863
+    },
+    {
+     "t": "del",
+     "ini": 28.874,
+     "fin": 28.993
+    },
+    {
+     "t": "palacio,",
+     "ini": 29.004,
+     "fin": 29.482
+    },
+    {
+     "t": "celoso,",
+     "ini": 29.75,
+     "fin": 30.18
+    },
+    {
+     "t": "te",
+     "ini": 30.46,
+     "fin": 30.51
+    },
+    {
+     "t": "copia",
+     "ini": 30.496,
+     "fin": 30.768
+    },
+    {
+     "t": "la",
+     "ini": 30.778,
+     "fin": 30.854
+    },
+    {
+     "t": "receta...",
+     "ini": 30.865,
+     "fin": 31.3
+    },
+    {
+     "t": "y",
+     "ini": 31.54,
+     "fin": 31.59
+    },
+    {
+     "t": "le",
+     "ini": 31.561,
+     "fin": 31.659
+    },
+    {
+     "t": "sale",
+     "ini": 31.67,
+     "fin": 31.898
+    },
+    {
+     "t": "crudo.",
+     "ini": 31.909,
+     "fin": 32.365
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "texto": "Mes seis: inventas el delivery. Los chasquis corren por relevos más de doscientos kilómetros al día, y tu cuy llega calientito al Cusco.",
+   "ini": 32.67,
+   "fin": 39.1,
+   "palabras": [
+    {
+     "t": "Mes",
+     "ini": 32.67,
+     "fin": 32.838
+    },
+    {
+     "t": "seis:",
+     "ini": 32.848,
+     "fin": 33.153
+    },
+    {
+     "t": "inventas",
+     "ini": 33.4,
+     "fin": 33.772
+    },
+    {
+     "t": "el",
+     "ini": 33.783,
+     "fin": 33.859
+    },
+    {
+     "t": "delivery.",
+     "ini": 33.87,
+     "fin": 34.29
+    },
+    {
+     "t": "Los",
+     "ini": 34.57,
+     "fin": 34.68
+    },
+    {
+     "t": "chasquis",
+     "ini": 34.691,
+     "fin": 35.061
+    },
+    {
+     "t": "corren",
+     "ini": 35.072,
+     "fin": 35.376
+    },
+    {
+     "t": "por",
+     "ini": 35.387,
+     "fin": 35.517
+    },
+    {
+     "t": "relevos",
+     "ini": 35.528,
+     "fin": 35.843
+    },
+    {
+     "t": "más",
+     "ini": 35.854,
+     "fin": 35.996
+    },
+    {
+     "t": "de",
+     "ini": 36.006,
+     "fin": 36.072
+    },
+    {
+     "t": "doscientos",
+     "ini": 36.083,
+     "fin": 36.506
+    },
+    {
+     "t": "kilómetros",
+     "ini": 36.517,
+     "fin": 36.963
+    },
+    {
+     "t": "al",
+     "ini": 36.974,
+     "fin": 37.061
+    },
+    {
+     "t": "día,",
+     "ini": 37.072,
+     "fin": 37.3
+    },
+    {
+     "t": "y",
+     "ini": 37.54,
+     "fin": 37.59
+    },
+    {
+     "t": "tu",
+     "ini": 37.572,
+     "fin": 37.68
+    },
+    {
+     "t": "cuy",
+     "ini": 37.691,
+     "fin": 37.843
+    },
+    {
+     "t": "llega",
+     "ini": 37.854,
+     "fin": 38.05
+    },
+    {
+     "t": "calientito",
+     "ini": 38.061,
+     "fin": 38.517
+    },
+    {
+     "t": "al",
+     "ini": 38.528,
+     "fin": 38.593
+    },
+    {
+     "t": "Cusco.",
+     "ini": 38.604,
+     "fin": 39.083
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "texto": "Año uno: el mismísimo Inca prueba tu cuy a la brasa, y te nombra cocinero del imperio.",
+   "ini": 39.4,
+   "fin": 43.46,
+   "palabras": [
+    {
+     "t": "Año",
+     "ini": 39.4,
+     "fin": 39.589
+    },
+    {
+     "t": "uno:",
+     "ini": 39.6,
+     "fin": 39.85
+    },
+    {
+     "t": "el",
+     "ini": 40.06,
+     "fin": 40.122
+    },
+    {
+     "t": "mismísimo",
+     "ini": 40.133,
+     "fin": 40.6
+    },
+    {
+     "t": "Inca",
+     "ini": 40.611,
+     "fin": 40.796
+    },
+    {
+     "t": "prueba",
+     "ini": 40.807,
+     "fin": 41.068
+    },
+    {
+     "t": "tu",
+     "ini": 41.078,
+     "fin": 41.187
+    },
+    {
+     "t": "cuy",
+     "ini": 41.198,
+     "fin": 41.361
+    },
+    {
+     "t": "a",
+     "ini": 41.372,
+     "fin": 41.422
+    },
+    {
+     "t": "la",
+     "ini": 41.405,
+     "fin": 41.47
+    },
+    {
+     "t": "brasa,",
+     "ini": 41.481,
+     "fin": 41.796
+    },
+    {
+     "t": "y",
+     "ini": 42.02,
+     "fin": 42.07
+    },
+    {
+     "t": "te",
+     "ini": 42.046,
+     "fin": 42.133
+    },
+    {
+     "t": "nombra",
+     "ini": 42.144,
+     "fin": 42.383
+    },
+    {
+     "t": "cocinero",
+     "ini": 42.394,
+     "fin": 42.785
+    },
+    {
+     "t": "del",
+     "ini": 42.796,
+     "fin": 42.905
+    },
+    {
+     "t": "imperio.",
+     "ini": 42.915,
+     "fin": 43.437
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "texto": "Por eso Pizarro no vino por el oro. Vino por tu cuy con papitas y ají. Y todo empezó con una pregunta:",
+   "ini": 43.76,
+   "fin": 48.69,
+   "palabras": [
+    {
+     "t": "Por",
+     "ini": 43.76,
+     "fin": 43.851
+    },
+    {
+     "t": "eso",
+     "ini": 43.862,
+     "fin": 44.047
+    },
+    {
+     "t": "Pizarro",
+     "ini": 44.058,
+     "fin": 44.417
+    },
+    {
+     "t": "no",
+     "ini": 44.428,
+     "fin": 44.547
+    },
+    {
+     "t": "vino",
+     "ini": 44.558,
+     "fin": 44.775
+    },
+    {
+     "t": "por",
+     "ini": 44.786,
+     "fin": 44.917
+    },
+    {
+     "t": "el",
+     "ini": 44.928,
+     "fin": 45.015
+    },
+    {
+     "t": "oro.",
+     "ini": 45.025,
+     "fin": 45.28
+    },
+    {
+     "t": "Vino",
+     "ini": 45.56,
+     "fin": 45.725
+    },
+    {
+     "t": "por",
+     "ini": 45.736,
+     "fin": 45.866
+    },
+    {
+     "t": "tu",
+     "ini": 45.877,
+     "fin": 45.975
+    },
+    {
+     "t": "cuy",
+     "ini": 45.986,
+     "fin": 46.127
+    },
+    {
+     "t": "con",
+     "ini": 46.138,
+     "fin": 46.269
+    },
+    {
+     "t": "papitas",
+     "ini": 46.28,
+     "fin": 46.638
+    },
+    {
+     "t": "y",
+     "ini": 46.649,
+     "fin": 46.699
+    },
+    {
+     "t": "ají.",
+     "ini": 46.693,
+     "fin": 46.96
+    },
+    {
+     "t": "Y",
+     "ini": 47.24,
+     "fin": 47.29
+    },
+    {
+     "t": "todo",
+     "ini": 47.284,
+     "fin": 47.491
+    },
+    {
+     "t": "empezó",
+     "ini": 47.502,
+     "fin": 47.817
+    },
+    {
+     "t": "con",
+     "ini": 47.828,
+     "fin": 47.969
+    },
+    {
+     "t": "una",
+     "ini": 47.98,
+     "fin": 48.121
+    },
+    {
+     "t": "pregunta:",
+     "ini": 48.132,
+     "fin": 48.665
+    }
+   ]
+  }
+ ]
+}

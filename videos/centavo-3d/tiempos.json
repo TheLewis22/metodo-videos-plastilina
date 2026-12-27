@@ -1,0 +1,1071 @@
+{
+ "duracion": 60.23,
+ "lineas": [
+  {
+   "n": 1,
+   "texto": "Recibirías ochenta y dos millones de dólares en segundos. Pero nunca los podrías tocar.",
+   "ini": 0.03,
+   "fin": 4.13,
+   "palabras": [
+    {
+     "t": "Recibirías",
+     "ini": 0.03,
+     "fin": 0.58
+    },
+    {
+     "t": "ochenta",
+     "ini": 0.591,
+     "fin": 0.895
+    },
+    {
+     "t": "y",
+     "ini": 0.906,
+     "fin": 0.956
+    },
+    {
+     "t": "dos",
+     "ini": 0.949,
+     "fin": 1.112
+    },
+    {
+     "t": "millones",
+     "ini": 1.123,
+     "fin": 1.449
+    },
+    {
+     "t": "de",
+     "ini": 1.46,
+     "fin": 1.525
+    },
+    {
+     "t": "dólares",
+     "ini": 1.536,
+     "fin": 1.895
+    },
+    {
+     "t": "en",
+     "ini": 1.906,
+     "fin": 2.004
+    },
+    {
+     "t": "segundos.",
+     "ini": 2.015,
+     "fin": 2.54
+    },
+    {
+     "t": "Pero",
+     "ini": 2.82,
+     "fin": 2.928
+    },
+    {
+     "t": "nunca",
+     "ini": 2.939,
+     "fin": 3.178
+    },
+    {
+     "t": "los",
+     "ini": 3.189,
+     "fin": 3.32
+    },
+    {
+     "t": "podrías",
+     "ini": 3.33,
+     "fin": 3.678
+    },
+    {
+     "t": "tocar.",
+     "ini": 3.689,
+     "fin": 4.13
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "texto": "Somos más de ocho mil millones de personas. Si cada una te manda un centavo, ¿te haces millonario?",
+   "ini": 4.43,
+   "fin": 9.2,
+   "palabras": [
+    {
+     "t": "Somos",
+     "ini": 4.43,
+     "fin": 4.718
+    },
+    {
+     "t": "más",
+     "ini": 4.729,
+     "fin": 4.892
+    },
+    {
+     "t": "de",
+     "ini": 4.903,
+     "fin": 4.99
+    },
+    {
+     "t": "ocho",
+     "ini": 5.001,
+     "fin": 5.207
+    },
+    {
+     "t": "mil",
+     "ini": 5.218,
+     "fin": 5.37
+    },
+    {
+     "t": "millones",
+     "ini": 5.381,
+     "fin": 5.696
+    },
+    {
+     "t": "de",
+     "ini": 5.707,
+     "fin": 5.772
+    },
+    {
+     "t": "personas.",
+     "ini": 5.783,
+     "fin": 6.32
+    },
+    {
+     "t": "Si",
+     "ini": 6.6,
+     "fin": 6.685
+    },
+    {
+     "t": "cada",
+     "ini": 6.696,
+     "fin": 6.892
+    },
+    {
+     "t": "una",
+     "ini": 6.903,
+     "fin": 7.066
+    },
+    {
+     "t": "te",
+     "ini": 7.077,
+     "fin": 7.164
+    },
+    {
+     "t": "manda",
+     "ini": 7.175,
+     "fin": 7.425
+    },
+    {
+     "t": "un",
+     "ini": 7.435,
+     "fin": 7.555
+    },
+    {
+     "t": "centavo,",
+     "ini": 7.566,
+     "fin": 8.012
+    },
+    {
+     "t": "¿te",
+     "ini": 8.27,
+     "fin": 8.32
+    },
+    {
+     "t": "haces",
+     "ini": 8.305,
+     "fin": 8.533
+    },
+    {
+     "t": "millonario?",
+     "ini": 8.544,
+     "fin": 9.164
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "texto": "En teoría, sí. Pero pasarían cinco cosas.",
+   "ini": 9.5,
+   "fin": 12.2,
+   "palabras": [
+    {
+     "t": "En",
+     "ini": 9.5,
+     "fin": 9.618
+    },
+    {
+     "t": "teoría,",
+     "ini": 9.629,
+     "fin": 10.031
+    },
+    {
+     "t": "sí.",
+     "ini": 10.31,
+     "fin": 10.55
+    },
+    {
+     "t": "Pero",
+     "ini": 10.83,
+     "fin": 10.94
+    },
+    {
+     "t": "pasarían",
+     "ini": 10.951,
+     "fin": 11.364
+    },
+    {
+     "t": "cinco",
+     "ini": 11.375,
+     "fin": 11.636
+    },
+    {
+     "t": "cosas.",
+     "ini": 11.647,
+     "fin": 12.19
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "texto": "Primero: tu celular colapsaría. Son ocho mil millones de notificaciones. Leyendo una por segundo, tardarías más de doscientos cincuenta años.",
+   "ini": 12.5,
+   "fin": 19.7,
+   "palabras": [
+    {
+     "t": "Primero:",
+     "ini": 12.5,
+     "fin": 12.89
+    },
+    {
+     "t": "tu",
+     "ini": 13.18,
+     "fin": 13.23
+    },
+    {
+     "t": "celular",
+     "ini": 13.229,
+     "fin": 13.566
+    },
+    {
+     "t": "colapsaría.",
+     "ini": 13.577,
+     "fin": 14.16
+    },
+    {
+     "t": "Son",
+     "ini": 14.44,
+     "fin": 14.583
+    },
+    {
+     "t": "ocho",
+     "ini": 14.594,
+     "fin": 14.779
+    },
+    {
+     "t": "mil",
+     "ini": 14.79,
+     "fin": 14.942
+    },
+    {
+     "t": "millones",
+     "ini": 14.953,
+     "fin": 15.29
+    },
+    {
+     "t": "de",
+     "ini": 15.301,
+     "fin": 15.366
+    },
+    {
+     "t": "notificaciones.",
+     "ini": 15.377,
+     "fin": 16.2
+    },
+    {
+     "t": "Leyendo",
+     "ini": 16.48,
+     "fin": 16.775
+    },
+    {
+     "t": "una",
+     "ini": 16.786,
+     "fin": 16.928
+    },
+    {
+     "t": "por",
+     "ini": 16.938,
+     "fin": 17.08
+    },
+    {
+     "t": "segundo,",
+     "ini": 17.091,
+     "fin": 17.515
+    },
+    {
+     "t": "tardarías",
+     "ini": 17.74,
+     "fin": 18.102
+    },
+    {
+     "t": "más",
+     "ini": 18.112,
+     "fin": 18.265
+    },
+    {
+     "t": "de",
+     "ini": 18.275,
+     "fin": 18.341
+    },
+    {
+     "t": "doscientos",
+     "ini": 18.352,
+     "fin": 18.83
+    },
+    {
+     "t": "cincuenta",
+     "ini": 18.841,
+     "fin": 19.221
+    },
+    {
+     "t": "años.",
+     "ini": 19.232,
+     "fin": 19.699
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "texto": "Segundo: tu banco te congelaría la cuenta. Tantos depósitos de golpe parecen lavado de dinero.",
+   "ini": 20.0,
+   "fin": 24.62,
+   "palabras": [
+    {
+     "t": "Segundo:",
+     "ini": 20.0,
+     "fin": 20.467
+    },
+    {
+     "t": "tu",
+     "ini": 20.72,
+     "fin": 20.77
+    },
+    {
+     "t": "banco",
+     "ini": 20.76,
+     "fin": 21.032
+    },
+    {
+     "t": "te",
+     "ini": 21.043,
+     "fin": 21.119
+    },
+    {
+     "t": "congelaría",
+     "ini": 21.13,
+     "fin": 21.619
+    },
+    {
+     "t": "la",
+     "ini": 21.63,
+     "fin": 21.695
+    },
+    {
+     "t": "cuenta.",
+     "ini": 21.706,
+     "fin": 22.08
+    },
+    {
+     "t": "Tantos",
+     "ini": 22.36,
+     "fin": 22.56
+    },
+    {
+     "t": "depósitos",
+     "ini": 22.571,
+     "fin": 23.038
+    },
+    {
+     "t": "de",
+     "ini": 23.049,
+     "fin": 23.114
+    },
+    {
+     "t": "golpe",
+     "ini": 23.125,
+     "fin": 23.418
+    },
+    {
+     "t": "parecen",
+     "ini": 23.429,
+     "fin": 23.766
+    },
+    {
+     "t": "lavado",
+     "ini": 23.777,
+     "fin": 24.049
+    },
+    {
+     "t": "de",
+     "ini": 24.06,
+     "fin": 24.136
+    },
+    {
+     "t": "dinero.",
+     "ini": 24.147,
+     "fin": 24.62
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "texto": "Tercero: las comisiones. En muchos bancos, transferir cuesta más que un centavo, así que casi nadie lo haría.",
+   "ini": 24.92,
+   "fin": 30.59,
+   "palabras": [
+    {
+     "t": "Tercero:",
+     "ini": 24.92,
+     "fin": 25.31
+    },
+    {
+     "t": "las",
+     "ini": 25.58,
+     "fin": 25.701
+    },
+    {
+     "t": "comisiones.",
+     "ini": 25.712,
+     "fin": 26.27
+    },
+    {
+     "t": "En",
+     "ini": 26.55,
+     "fin": 26.611
+    },
+    {
+     "t": "muchos",
+     "ini": 26.622,
+     "fin": 26.894
+    },
+    {
+     "t": "bancos,",
+     "ini": 26.905,
+     "fin": 27.318
+    },
+    {
+     "t": "transferir",
+     "ini": 27.57,
+     "fin": 27.926
+    },
+    {
+     "t": "cuesta",
+     "ini": 27.937,
+     "fin": 28.209
+    },
+    {
+     "t": "más",
+     "ini": 28.22,
+     "fin": 28.415
+    },
+    {
+     "t": "que",
+     "ini": 28.426,
+     "fin": 28.513
+    },
+    {
+     "t": "un",
+     "ini": 28.524,
+     "fin": 28.633
+    },
+    {
+     "t": "centavo,",
+     "ini": 28.644,
+     "fin": 29.089
+    },
+    {
+     "t": "así",
+     "ini": 29.34,
+     "fin": 29.481
+    },
+    {
+     "t": "que",
+     "ini": 29.492,
+     "fin": 29.589
+    },
+    {
+     "t": "casi",
+     "ini": 29.6,
+     "fin": 29.85
+    },
+    {
+     "t": "nadie",
+     "ini": 29.861,
+     "fin": 30.078
+    },
+    {
+     "t": "lo",
+     "ini": 30.089,
+     "fin": 30.176
+    },
+    {
+     "t": "haría.",
+     "ini": 30.187,
+     "fin": 30.589
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "texto": "Cuarto: más de mil millones de adultos ni siquiera tienen cuenta bancaria. Nunca te llegaría todo.",
+   "ini": 30.89,
+   "fin": 35.5,
+   "palabras": [
+    {
+     "t": "Cuarto:",
+     "ini": 30.89,
+     "fin": 31.201
+    },
+    {
+     "t": "más",
+     "ini": 31.45,
+     "fin": 31.592
+    },
+    {
+     "t": "de",
+     "ini": 31.603,
+     "fin": 31.668
+    },
+    {
+     "t": "mil",
+     "ini": 31.679,
+     "fin": 31.809
+    },
+    {
+     "t": "millones",
+     "ini": 31.82,
+     "fin": 32.146
+    },
+    {
+     "t": "de",
+     "ini": 32.157,
+     "fin": 32.212
+    },
+    {
+     "t": "adultos",
+     "ini": 32.222,
+     "fin": 32.57
+    },
+    {
+     "t": "ni",
+     "ini": 32.581,
+     "fin": 32.668
+    },
+    {
+     "t": "siquiera",
+     "ini": 32.679,
+     "fin": 33.027
+    },
+    {
+     "t": "tienen",
+     "ini": 33.038,
+     "fin": 33.309
+    },
+    {
+     "t": "cuenta",
+     "ini": 33.32,
+     "fin": 33.559
+    },
+    {
+     "t": "bancaria.",
+     "ini": 33.57,
+     "fin": 34.07
+    },
+    {
+     "t": "Nunca",
+     "ini": 34.35,
+     "fin": 34.591
+    },
+    {
+     "t": "te",
+     "ini": 34.602,
+     "fin": 34.7
+    },
+    {
+     "t": "llegaría",
+     "ini": 34.711,
+     "fin": 35.069
+    },
+    {
+     "t": "todo.",
+     "ini": 35.08,
+     "fin": 35.461
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "texto": "Quinto: los impuestos. En muchos países un regalo así paga impuestos, y perderías una buena parte.",
+   "ini": 35.8,
+   "fin": 40.92,
+   "palabras": [
+    {
+     "t": "Quinto:",
+     "ini": 35.8,
+     "fin": 36.115
+    },
+    {
+     "t": "los",
+     "ini": 36.332,
+     "fin": 36.463
+    },
+    {
+     "t": "impuestos.",
+     "ini": 36.473,
+     "fin": 37.02
+    },
+    {
+     "t": "En",
+     "ini": 37.3,
+     "fin": 37.362
+    },
+    {
+     "t": "muchos",
+     "ini": 37.373,
+     "fin": 37.656
+    },
+    {
+     "t": "países",
+     "ini": 37.667,
+     "fin": 38.036
+    },
+    {
+     "t": "un",
+     "ini": 38.047,
+     "fin": 38.134
+    },
+    {
+     "t": "regalo",
+     "ini": 38.145,
+     "fin": 38.449
+    },
+    {
+     "t": "así",
+     "ini": 38.46,
+     "fin": 38.656
+    },
+    {
+     "t": "paga",
+     "ini": 38.667,
+     "fin": 38.873
+    },
+    {
+     "t": "impuestos,",
+     "ini": 38.884,
+     "fin": 39.384
+    },
+    {
+     "t": "y",
+     "ini": 39.6,
+     "fin": 39.65
+    },
+    {
+     "t": "perderías",
+     "ini": 39.634,
+     "fin": 40.08
+    },
+    {
+     "t": "una",
+     "ini": 40.09,
+     "fin": 40.221
+    },
+    {
+     "t": "buena",
+     "ini": 40.232,
+     "fin": 40.449
+    },
+    {
+     "t": "parte.",
+     "ini": 40.46,
+     "fin": 40.92
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "texto": "Y si te lo mandaran en monedas, serían más de veinte mil toneladas. Pesan más que dos torres Eiffel, y necesitarías unos ochocientos camiones para llevarlas.",
+   "ini": 41.22,
+   "fin": 48.52,
+   "palabras": [
+    {
+     "t": "Y",
+     "ini": 41.22,
+     "fin": 41.27
+    },
+    {
+     "t": "si",
+     "ini": 41.268,
+     "fin": 41.377
+    },
+    {
+     "t": "te",
+     "ini": 41.388,
+     "fin": 41.464
+    },
+    {
+     "t": "lo",
+     "ini": 41.475,
+     "fin": 41.551
+    },
+    {
+     "t": "mandaran",
+     "ini": 41.562,
+     "fin": 41.931
+    },
+    {
+     "t": "en",
+     "ini": 41.942,
+     "fin": 42.018
+    },
+    {
+     "t": "monedas,",
+     "ini": 42.029,
+     "fin": 42.47
+    },
+    {
+     "t": "serían",
+     "ini": 42.71,
+     "fin": 42.996
+    },
+    {
+     "t": "más",
+     "ini": 43.007,
+     "fin": 43.159
+    },
+    {
+     "t": "de",
+     "ini": 43.17,
+     "fin": 43.235
+    },
+    {
+     "t": "veinte",
+     "ini": 43.246,
+     "fin": 43.496
+    },
+    {
+     "t": "mil",
+     "ini": 43.507,
+     "fin": 43.659
+    },
+    {
+     "t": "toneladas.",
+     "ini": 43.67,
+     "fin": 44.14
+    },
+    {
+     "t": "Pesan",
+     "ini": 44.42,
+     "fin": 44.622
+    },
+    {
+     "t": "más",
+     "ini": 44.633,
+     "fin": 44.796
+    },
+    {
+     "t": "que",
+     "ini": 44.807,
+     "fin": 44.894
+    },
+    {
+     "t": "dos",
+     "ini": 44.905,
+     "fin": 45.068
+    },
+    {
+     "t": "torres",
+     "ini": 45.078,
+     "fin": 45.361
+    },
+    {
+     "t": "Eiffel,",
+     "ini": 45.372,
+     "fin": 45.698
+    },
+    {
+     "t": "y",
+     "ini": 45.96,
+     "fin": 46.01
+    },
+    {
+     "t": "necesitarías",
+     "ini": 45.981,
+     "fin": 46.622
+    },
+    {
+     "t": "unos",
+     "ini": 46.633,
+     "fin": 46.818
+    },
+    {
+     "t": "ochocientos",
+     "ini": 46.828,
+     "fin": 47.307
+    },
+    {
+     "t": "camiones",
+     "ini": 47.318,
+     "fin": 47.687
+    },
+    {
+     "t": "para",
+     "ini": 47.698,
+     "fin": 47.85
+    },
+    {
+     "t": "llevarlas.",
+     "ini": 47.861,
+     "fin": 48.513
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "texto": "Lo más curioso: aun con ochenta y dos millones, los más ricos del mundo tendrían miles de veces más que tú.",
+   "ini": 48.82,
+   "fin": 53.63,
+   "palabras": [
+    {
+     "t": "Lo",
+     "ini": 48.82,
+     "fin": 48.908
+    },
+    {
+     "t": "más",
+     "ini": 48.919,
+     "fin": 49.093
+    },
+    {
+     "t": "curioso:",
+     "ini": 49.104,
+     "fin": 49.56
+    },
+    {
+     "t": "aun",
+     "ini": 49.75,
+     "fin": 49.876
+    },
+    {
+     "t": "con",
+     "ini": 49.887,
+     "fin": 50.017
+    },
+    {
+     "t": "ochenta",
+     "ini": 50.028,
+     "fin": 50.3
+    },
+    {
+     "t": "y",
+     "ini": 50.31,
+     "fin": 50.36
+    },
+    {
+     "t": "dos",
+     "ini": 50.343,
+     "fin": 50.495
+    },
+    {
+     "t": "millones,",
+     "ini": 50.506,
+     "fin": 50.93
+    },
+    {
+     "t": "los",
+     "ini": 51.13,
+     "fin": 51.256
+    },
+    {
+     "t": "más",
+     "ini": 51.267,
+     "fin": 51.408
+    },
+    {
+     "t": "ricos",
+     "ini": 51.419,
+     "fin": 51.669
+    },
+    {
+     "t": "del",
+     "ini": 51.68,
+     "fin": 51.789
+    },
+    {
+     "t": "mundo",
+     "ini": 51.8,
+     "fin": 52.039
+    },
+    {
+     "t": "tendrían",
+     "ini": 52.05,
+     "fin": 52.43
+    },
+    {
+     "t": "miles",
+     "ini": 52.441,
+     "fin": 52.68
+    },
+    {
+     "t": "de",
+     "ini": 52.691,
+     "fin": 52.756
+    },
+    {
+     "t": "veces",
+     "ini": 52.767,
+     "fin": 53.06
+    },
+    {
+     "t": "más",
+     "ini": 53.071,
+     "fin": 53.234
+    },
+    {
+     "t": "que",
+     "ini": 53.245,
+     "fin": 53.332
+    },
+    {
+     "t": "tú.",
+     "ini": 53.343,
+     "fin": 53.626
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "texto": "¿Tú qué harías con ochenta y dos millones? Escríbelo en los comentarios.",
+   "ini": 53.93,
+   "fin": 57.05,
+   "palabras": [
+    {
+     "t": "¿Tú",
+     "ini": 53.93,
+     "fin": 53.993
+    },
+    {
+     "t": "qué",
+     "ini": 54.004,
+     "fin": 54.102
+    },
+    {
+     "t": "harías",
+     "ini": 54.113,
+     "fin": 54.363
+    },
+    {
+     "t": "con",
+     "ini": 54.373,
+     "fin": 54.504
+    },
+    {
+     "t": "ochenta",
+     "ini": 54.515,
+     "fin": 54.787
+    },
+    {
+     "t": "y",
+     "ini": 54.797,
+     "fin": 54.847
+    },
+    {
+     "t": "dos",
+     "ini": 54.83,
+     "fin": 54.971
+    },
+    {
+     "t": "millones?",
+     "ini": 54.982,
+     "fin": 55.34
+    },
+    {
+     "t": "Escríbelo",
+     "ini": 55.62,
+     "fin": 56.047
+    },
+    {
+     "t": "en",
+     "ini": 56.058,
+     "fin": 56.112
+    },
+    {
+     "t": "los",
+     "ini": 56.123,
+     "fin": 56.253
+    },
+    {
+     "t": "comentarios.",
+     "ini": 56.264,
+     "fin": 57.014
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "texto": "Y recuerda: si cada persona del mundo te manda un centavo...",
+   "ini": 57.35,
+   "fin": 60.19,
+   "palabras": [
+    {
+     "t": "Y",
+     "ini": 57.35,
+     "fin": 57.4
+    },
+    {
+     "t": "recuerda:",
+     "ini": 57.409,
+     "fin": 57.876
+    },
+    {
+     "t": "si",
+     "ini": 58.12,
+     "fin": 58.192
+    },
+    {
+     "t": "cada",
+     "ini": 58.202,
+     "fin": 58.398
+    },
+    {
+     "t": "persona",
+     "ini": 58.409,
+     "fin": 58.757
+    },
+    {
+     "t": "del",
+     "ini": 58.768,
+     "fin": 58.887
+    },
+    {
+     "t": "mundo",
+     "ini": 58.898,
+     "fin": 59.137
+    },
+    {
+     "t": "te",
+     "ini": 59.148,
+     "fin": 59.235
+    },
+    {
+     "t": "manda",
+     "ini": 59.246,
+     "fin": 59.507
+    },
+    {
+     "t": "un",
+     "ini": 59.518,
+     "fin": 59.637
+    },
+    {
+     "t": "centavo...",
+     "ini": 59.648,
+     "fin": 60.159
+    }
+   ]
+  }
+ ]
+}

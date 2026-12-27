@@ -56,7 +56,9 @@ Los efectos de sonido no están en el repositorio. Hay que ponerlos en `sfx/`; l
 | `videos/semilla-3d`, `moneda-3d`, `espina-3d`, `gases-3d`, `astilla-3d` | Los otros episodios de "¿Qué pasa dentro de tu cuerpo si...?" |
 | `videos/semilla-3d/cuerpo.py` | Garganta, esófago, estómago e intestino reutilizables |
 | `videos/nvidia` | Episodio "CEO por un día"; de aquí salen materiales y personas genéricas |
-| `videos/inca`, `videos/centavo-3d` | Solo las piezas de base que usan los demás |
+| `videos/inca` | Serie "¿Y si... en el Imperio Inca?" (pollería y celular). Uso: `bash render.sh polleria "1 2 3"` y `python montaje.py polleria` |
+| `videos/centavo-3d` | Episodio "todos te transfieren un centavo" y las primeras pruebas de estilo. `encargo.md` es el pedido con el que Codex escribió la primera versión |
+| `videos-2d/` | El método anterior, dibujado por código en 2D: 9 videos de "¿Qué harías si...?". [Guía](docs/6-metodo-2d.md) |
 | `guiones/` | Guiones con escenas y fuentes |
 | `docs/` | Las guías de cada paso |
 

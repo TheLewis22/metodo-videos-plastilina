@@ -26,3 +26,15 @@ Se programa en YouTube y TikTok a la vez con [Zernio](https://zernio.com), desde
 | 6 PM | 7 PM | 6 PM | 5 PM | 2 PM | 11 AM | 7 PM |
 
 Son un punto de partida; conviene ajustarlas con los datos de audiencia de YouTube Studio.
+
+## Medir cómo va un video
+
+También con Zernio, desde `call_operation` con la operación `getInsightsMetrics`:
+
+```json
+{"accountId": "<cuenta>", "platformPostId": "<id del video>", "groupBy": "retention"}
+```
+
+- La retención dice en qué segundo se va la gente. YouTube tarda 2 o 3 días en darla.
+- Si la respuesta trae `syncPending: true`, los ceros no son reales: hay que esperar y volver a pedirla.
+- Para comparar videos, mirar las vistas de cada uno a las mismas horas de publicado (por ejemplo, 24 y 48 h).

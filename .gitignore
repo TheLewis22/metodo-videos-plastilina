@@ -14,3 +14,11 @@ hoja*.jpg
 portada-*.jpg
 .env
 .claude/
+# motor 2D, se descarga con preparar.sh
+.motor/
+videos-2d/*/engine/
+videos-2d/*/assets/
+videos-2d/*/out/
+videos-2d/*/index.html
+videos-2d/*/package.json
+videos-2d/miniaturas/

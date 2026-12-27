@@ -1,0 +1,1 @@
+for e in $1; do ESTILO=$e "${BLENDER:-C:/Program Files/Blender Foundation/Blender 5.3/blender.exe}" -b --factory-startup -P estilos.py -- --escena 1 > log_e$e.txt 2>&1; grep -E 'TIEMPO|Error|line [0-9]+' log_e$e.txt | grep -v cache | tail -4; done
